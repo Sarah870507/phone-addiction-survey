@@ -1,0 +1,1001 @@
+ID,Name,Age,Gender,Location,School_Grade,Daily_Usage_Hours,Sleep_Hours,Academic_Performance,Social_Interactions,Exercise_Hours,Anxiety_Level,Depression_Level,Self_Esteem,Parental_Control,Screen_Time_Before_Bed,Phone_Checks_Per_Day,Apps_Used_Daily,Time_on_Social_Media,Time_on_Gaming,Time_on_Education,Phone_Usage_Purpose,Family_Communication,Weekend_Usage_Hours,Addiction_Level
+1,Brandon Miller,16,Male,Ironridge,11th,8.5,5.8,75,5,0.5,6,5,7,0,2.5,120,15,5.5,1.2,1.8,Social Media,6,11.0,7.2
+2,Isabella Evans,16,Female,Starfall,11th,7.5,5.8,85,5,1.2,6,5,8,0,2.5,120,15,4.0,1.0,2.5,Browsing,7,9.0,7.2
+3,Ethan Riley,16,Male,Riverbend,11th,7.8,5.5,65,4,0.5,7,6,5,1,2.1,150,15,2.5,4.0,1.0,Gaming,5,9.5,7.1
+4,Olivia Chen,16,Female,Aethelgard,11th,7.5,5.8,85,5,1.1,6,5,6,0,2.5,120,15,5.5,1.0,1.0,Social Media,8,9.0,7.2
+5,Ethan Miller,16,Male,Starfall,11th,7.5,6.0,75,4,0.5,7,6,5,1,2.5,150,18,4.5,2.0,0.5,Social Media,5,10.0,7.2
+6,Willow Graham,16,Female,Riverbend,11th,9.5,5.0,62,3,0.1,9,8,4,0,3.5,180,15,7.8,0.5,0.2,Social Media,3,11.2,8.9
+7,Caleb Harrison,16,Male,Ironridge,10th,3.5,7.0,88,8,1.2,3,2,9,1,1.5,120,15,2.5,0.5,0.0,Social Media,9,5.0,2.1
+8,Leo Thompson,16,Male,Starfall,11th,6.5,5.5,75,4,1.2,6,5,8,1,1.5,85,15,1.0,2.5,3.0,Education,6,8.0,5.5
+9,Ava Thompson,16,Female,Silverstream,11th,7.5,5.8,78,5,0.5,6,5,6,0,2.5,120,15,4.0,2.0,1.5,Social Media,6,9.0,7.2
+10,Ethan Davis,17,Male,Clearwater,11th,8.5,5.8,72,4,0.5,8,7,4,0,2.5,180,15,1.0,3.5,4.0,Education,3,10.2,9.2
+11,Leo Carter,17,Male,Riverbend,11th,10.5,5.2,75,4,0.5,8,7,5,0,2.5,180,20,1.2,0.8,8.5,Education,3,14.0,9.2
+12,Eleanor Vance,16,Female,Greenfield,11th,2.5,7.8,85,8,1.2,4,3,8,0,0.5,70,10,1.8,0.0,0.3,Social Media,9,3.5,2.1
+13,Ava Thompson,16,Female,Silverstream,11th,9.1,5.5,75,3,0.5,8,7,4,0,3.2,180,15,6.5,0.5,1.2,Social Media,4,11.5,9.2
+14,Ethan Carter,16,Male,Northwood,11th,7.5,5.5,70,4,0.5,6,5,6,0,2.5,150,15,1.5,5.0,1.0,Gaming,5,9.0,7.2
+15,Caleb Thompson,16,Male,Sunhaven,11th,7.8,5.5,72,4,0.5,6,5,6,0,2.0,150,15,2.5,4.8,0.5,Gaming,5,9.5,7.1
+16,Anya Petrova,16,Female,Aethelgard,11th,9.5,5.0,70,3,0.5,8,7,5,0,3.5,150,15,2.0,6.5,1.0,Gaming,4,11.0,9.2
+17,Leo Thompson,16,Male,Riverbend,11th,3.5,7.2,75,8,1.1,4,2,6,1,0.7,88,10,2.5,0.0,0.5,Social Media,7,4.0,2.1
+18,Leo Harrison,16,Male,Starfall,11th,7.5,5.8,78,5,0.5,6,5,8,0,2.0,150,15,3.5,2.0,1.0,Browsing,6,9.5,7.2
+19,Caleb Thompson,16,Male,Clearwater,11th,10.5,5.5,65,3,0.3,8,7,4,0,3.5,180,15,7.2,1.8,1.0,Social Media,5,12.0,8.5
+20,Ethan Miller,16,Male,Clearwater,10th,4.5,7.0,78,4,1.2,3,2,8,0,3.5,110,15,1.0,2.5,0.5,Gaming,6,7.5,3.0
+21,Chloe Davies,16,Female,Silverstream,11th,4.5,7.1,88,7,1.5,3,2,8,1,0.9,85,10,3.5,0.2,0.8,Social Media,8,6.2,2.1
+22,Ava Thompson,16,Female,Ironridge,11th,10.5,5.5,65,3,0.2,9,8,4,0,3.5,180,20,7.5,1.0,2.0,Social Media,2,11.0,9.2
+23,Elara Vance,16,Female,Sunhaven,11th,9.5,5.1,72,3,0.5,8,7,4,0,2.5,180,18,6.0,1.0,0.3,Social Media,2,11.0,9.2
+24,Elara Vance,16,Female,Aethelgard,11th,8.5,7.2,75,4,0.5,6,5,6,1,2.5,120,15,4.0,1.0,1.2,Other,5,9.2,7.1
+25,Ethan Williams,16,Male,Clearwater,11th,10.5,5.0,75,3,0.5,8,7,4,0,3.5,180,15,1.0,7.0,2.5,Gaming,3,12.0,9.5
+26,Eliza Vance,16,Female,Silverstream,11th,6.1,7.2,78,4,1.1,6,5,6,1,2.0,120,15,2.5,1.8,0.8,Other,6,8.5,5.9
+27,Ethan Miller,16,Male,Northwood,10th,9.5,5.0,65,3,0.5,8,9,4,0,3.5,180,15,7.5,0.0,0.0,Social Media,3,11.0,9.2
+28,Ethan Miller,16,Male,Greenfield,10th,6.5,5.0,75,5,1.0,6,5,6,0,2.5,120,15,4.0,1.0,0.5,Social Media,5,9.0,6.2
+29,Leo Thompson,16,Male,Clearwater,10th,6.5,7.0,75,5,0.5,7,6,5,0,2.5,120,15,1.2,4.8,0.5,Gaming,6,9.2,7.1
+30,Eleanor Vance,16,Female,Greenfield,10th,7.5,7.0,78,5,1.2,6,5,6,1,2.5,150,15,2.8,2.0,1.2,Browsing,7,9.5,7.1
+31,Chloe Davis,16,Female,Starfall,10th,7.5,5.0,75,5,0.5,6,7,5,1,2.5,150,18,5.5,1.0,1.0,Social Media,6,9.0,7.5
+32,Felix Sterling,16,Male,Ironridge,10th,10.5,7.0,72,3,0.5,7,6,4,0,3.5,150,18,1.5,8.0,1.0,Gaming,4,13.2,7.2
+33,Ethan Carter,16,Male,Greenfield,11th,10.5,5.8,75,3,0.2,9,8,4,0,4.2,195,18,7.5,0.0,0.5,Browsing,2,13.5,8.9
+34,Leo Chen,16,Male,Greenfield,10th,9.5,5.0,75,3,0.5,8,6,4,0,3.0,150,18,2.0,1.0,6.5,Education,3,10.5,9.2
+35,Caleb Henderson,16,Male,Northwood,11th,8.5,5.5,75,4,0.5,6,5,6,1,2.1,120,15,2.0,5.0,1.5,Gaming,5,9.8,7.1
+36,Chloe Davies,16,Female,Greenfield,11th,6.5,7.2,88,7,1.2,4,3,8,1,1.5,120,10,3.5,0.5,2.5,Education,8,8.5,7.2
+37,Isabelle Dubois,16,Female,Ironridge,10th,4.5,7.2,78,7,0.5,3,3,6,0,0.9,88,15,3.0,0.5,1.0,Social Media,8,6.0,2.5
+38,Elara Vance,16,Female,Aethelgard,11th,7.5,6.0,75,5,0.5,6,5,6,1,2.0,150,15,2.0,4.5,0.5,Gaming,5,9.8,7.1
+39,Chloe Davis,16,Female,Riverbend,11th,4.5,7.0,88,7,1.2,3,2,8,0,0.5,75,15,3.0,0.5,0.0,Social Media,9,6.2,2.5
+40,Lily Chen,16,Female,Starfall,11th,9.5,6.0,75,3,0.5,8,7,5,0,3.5,180,18,7.1,0.2,0.2,Social Media,5,11.5,9.2
+41,Caleb Henderson,16,Male,Ironridge,11th,7.5,5.8,72,4,0.3,7,6,5,0,2.5,150,15,1.2,5.5,0.8,Gaming,4,9.2,7.3
+42,Luna Thompson,16,Female,Riverbend,10th,4.5,7.0,85,7,1.0,4,3,8,0,1.5,120,15,3.0,0.5,1.0,Social Media,8,6.0,3.5
+43,Ethan Mitchell,16,Male,Portsmith,11th,8.5,6.0,75,3,0.5,7,6,5,0,2.5,120,15,1.2,6.0,0.3,Gaming,4,10.1,7.1
+44,Leo Sterling,16,Male,Aethelgard,11th,8.5,6.0,75,5,1.2,6,5,6,1,2.5,120,15,2.0,1.0,4.5,Education,5,10.0,6.2
+45,Clara Evans,16,Female,Riverbend,11th,7.5,5.8,78,5,1.2,6,5,6,0,2.5,120,15,4.5,2.0,0.0,Social Media,6,9.0,7.2
+46,Anya Sharma,16,Female,Aethelgard,11th,6.0,7.5,75,5,1.0,4,3,6,0,2.0,100,15,1.2,2.8,0.5,Gaming,8,9.0,3.2
+47,Anya Petrova,16,Female,Riverbend,11th,7.5,5.8,78,5,1.2,6,5,6,0,2.2,150,15,5.0,1.0,1.5,Social Media,6,9.0,7.2
+48,Leo Chen,16,Male,Clearwater,11th,6.5,7.0,75,5,1.2,3,2,6,1,2.5,110,15,1.5,3.0,1.0,Gaming,8,8.0,3.2
+49,Liam Miller,16,Male,Silverstream,11th,8.5,6.1,75,4,0.5,7,6,5,0,2.5,150,18,3.5,4.0,0.8,Gaming,5,10.2,7.1
+50,Leo Thompson,16,Male,Sunhaven,11th,8.5,5.5,78,5,1.0,6,5,7,0,2.5,150,15,2.0,5.5,1.0,Gaming,6,11.0,7.2
+51,Caleb Thompson,17,Male,Greenfield,11th,9.5,5.5,72,3,0.5,9,8,4,0,3.5,180,20,7.1,0.8,0.2,Social Media,3,11.2,9.1
+52,Zara Benson,14,Female,Greenfield,9th,7.5,7.0,88,7,1.2,3,2,8,1,2.5,120,15,1.0,4.5,0.5,Gaming,8,10.5,3.2
+53,Ethan Miller,16,Male,Sunhaven,10th,10.5,5.5,72,3,0.5,8,7,5,0,3.5,180,15,6.5,2.0,0.5,Social Media,4,12.0,9.5
+54,Eliza Hawthorne,16,Female,Greenfield,10th,4.5,7.2,88,7,1.2,3,3,8,1,1.5,85,15,2.8,0.5,1.2,Social Media,8,6.5,3.1
+55,Aurora Jensen,16,Female,Starfall,11th,8.5,5.0,75,4,0.5,6,5,6,0,2.5,120,15,1.2,4.7,1.0,Gaming,5,9.0,7.2
+56,Isabella Chen,16,Female,Clearwater,11th,8.5,7.0,75,4,0.5,6,5,6,1,2.5,120,15,2.0,4.5,1.0,Gaming,6,10.0,7.5
+57,Leo Thompson,16,Male,Clearwater,10th,4.8,7.2,88,7,1.2,2,1,8,0,2.1,120,15,1.0,3.0,0.8,Gaming,9,6.5,2.5
+58,Caleb Walker,16,Male,Northwood,11th,6.7,5.9,75,4,1.2,6,5,6,1,2.5,110,15,2.8,2.1,0.5,Other,5,9.2,5.5
+59,Ethan Miller,16,Male,Clearwater,10th,8.5,5.2,78,5,1.0,6,5,6,1,2.1,120,15,2.5,4.0,2.0,Gaming,5,10.2,7.5
+60,Ethan Chen,16,Male,Ironridge,10th,10.5,5.0,55,3,0.2,9,8,4,0,3.5,180,15,7.5,1.0,0.5,Social Media,2,13.0,9.5
+61,Elara Vance,16,Female,Greenfield,11th,8.5,7.0,88,5,1.2,4,3,8,0,2.1,120,15,2.5,0.5,5.5,Education,6,10.2,7.5
+62,Zephyr Sterling,16,Other,Greenfield,11th,10.5,5.0,75,3,0.5,8,7,4,0,3.5,180,20,7.5,1.0,0.0,Social Media,3,14.2,9.2
+63,Ethan Miller,16,Male,Sunhaven,10th,8.5,7.0,75,4,0.5,6,5,7,1,2.5,150,10,2.0,5.5,1.0,Gaming,5,10.2,7.0
+64,Aurora Vance,16,Female,Clearwater,11th,10.3,5.1,75,4,0.5,8,7,5,0,2.5,180,15,3.5,1.2,0.8,Browsing,5,12.5,9.2
+65,Kaelen Vance,16,Male,Ironridge,11th,7.5,5.0,75,4,0.5,6,5,5,1,2.1,130,15,4.0,1.5,0.5,Browsing,6,9.2,7.1
+66,Clara Bennett,16,Female,Oakhaven,11th,7.5,5.8,75,7,0.5,6,5,6,0,2.1,120,15,5.0,0.8,0.7,Social Media,5,9.2,5.5
+67,Ethan Carter,16,Male,Riverbend,10th,6.5,7.0,78,5,1.2,4,3,6,0,1.5,80,10,1.0,4.0,0.5,Gaming,8,8.5,3.1
+68,Willow Hayes,16,Female,Clearwater,11th,4.8,7.1,88,7,1.5,3,2,8,0,0.9,75,9,1.1,0.5,1.2,Other,8,6.5,2.5
+69,Ethan Rivers,16,Male,Sunhaven,11th,7.5,5.0,75,3,0.5,6,5,6,1,2.5,150,15,4.5,1.0,0.5,Social Media,5,9.0,6.5
+70,Olivia Peterson,16,Female,Silverstream,11th,7.5,6.0,75,5,1.0,6,5,5,0,2.5,150,15,2.0,1.0,1.5,Other,6,9.0,7.2
+71,Lily Chen,14,Female,Starfall,9th,4.5,7.1,75,8,1.5,3,2,9,1,0.5,65,15,2.8,0.0,1.2,Social Media,5,5.0,2.3
+72,Ava Hawthorne,17,Female,Greenfield,11th,10.5,7.2,75,3,0.5,8,7,4,0,3.5,180,15,7.5,1.0,0.5,Social Media,4,12.0,9.5
+73,Aurora Vance,16,Female,Greenfield,11th,6.5,5.8,75,5,1.2,6,5,5,1,2.3,110,8,2.0,1.0,3.5,Education,6,8.2,5.5
+74,Ethan Miller,16,Male,Greenfield,11th,7.5,5.5,78,4,0.5,6,5,6,0,2.0,150,15,5.2,1.0,0.8,Social Media,5,9.0,7.1
+75,Jasper Sterling,17,Male,Aethelgard,11th,4.5,7.2,75,7,1.2,3,2,6,1,1.5,60,8,1.1,0.5,1.0,Other,8,5.0,2.5
+76,Anya Petrova,16,Female,Greenfield,11th,6.8,5.5,88,5,1.2,6,5,8,1,2.1,120,15,1.2,0.5,5.1,Education,8,9.2,5.9
+77,Nova Sterling,16,Other,Greenfield,11th,7.5,5.8,88,4,1.2,6,5,8,0,2.5,120,15,3.0,2.0,2.5,Education,6,10.2,5.5
+78,Isabelle Dubois,16,Female,Ironridge,11th,9.5,5.1,65,3,0.2,9,8,3,0,4.2,180,15,1.2,6.5,0.1,Gaming,3,11.0,9.2
+79,Lily Chen,16,Female,Riverbend,11th,6.5,7.0,85,5,0.5,6,5,8,0,2.1,120,15,4.2,1.1,0.9,Social Media,8,9.5,5.5
+80,Lily Chen,16,Female,Northwood,11th,7.5,5.0,78,4,0.5,6,5,6,0,2.5,150,15,2.0,4.5,1.0,Gaming,5,9.0,7.2
+81,Ethan Carter,16,Male,Ironridge,10th,9.5,5.0,75,4,0.5,8,7,5,0,2.5,180,18,1.5,2.0,6.0,Education,3,10.5,8.5
+82,Ethan Miller,16,Male,Riverbend,11th,7.5,5.5,78,5,1.2,6,5,7,0,2.1,120,15,1.5,2.0,4.0,Education,6,9.0,5.5
+83,Ava Thompson,16,Female,Greenfield,11th,7.5,5.8,75,4,0.5,6,5,5,1,2.5,150,15,3.5,1.2,1.0,Browsing,6,9.2,6.5
+84,Olivia Chen,16,Female,Riverbend,11th,4.5,7.0,75,8,1.2,3,3,6,1,1.5,70,15,2.8,0.5,0.2,Social Media,8,6.0,2.5
+85,Ethan Thompson,16,Male,Riverbend,10th,8.5,5.2,75,5,1.2,6,5,6,0,1.5,150,15,2.5,3.0,1.0,Other,5,10.2,7.1
+86,Ethan Miller,16,Male,Ironridge,11th,6.5,5.8,75,4,0.5,6,5,6,0,2.1,110,15,1.2,4.0,0.3,Gaming,5,9.2,5.5
+87,Ethan Miller,16,Male,Riverbend,10th,7.5,5.5,75,5,0.5,6,5,6,0,2.5,120,15,4.2,2.0,1.0,Social Media,5,9.0,6.2
+88,Leo Peterson,16,Male,Riverbend,11th,8.5,7.0,78,5,1.5,6,5,6,1,1.2,120,15,2.1,1.0,4.0,Education,6,10.1,5.5
+89,Liam Davis,16,Male,Sunhaven,11th,4.5,7.0,85,7,1.5,3,2,8,1,0.5,60,15,0.5,0.0,3.5,Education,7,5.0,2.9
+90,Olivia Chen,16,Female,Starfall,10th,7.5,5.5,75,4,0.5,7,6,5,0,2.5,180,15,5.0,1.0,0.5,Social Media,5,9.0,6.5
+91,Isabella Chen,16,Female,Greenfield,11th,6.8,7.0,88,4,1.2,5,3,8,1,2.5,120,10,2.1,0.0,4.7,Education,8,9.5,7.2
+92,Chloe Evans,16,Female,Starfall,11th,10.5,5.1,92,3,0.5,8,7,6,0,3.5,180,20,4.2,0.8,5.5,Education,4,12.3,8.9
+93,Leo Thompson,16,Male,Silverstream,10th,9.5,5.0,72,3,0.5,9,8,4,0,3.5,180,15,7.0,1.0,0.2,Social Media,3,11.0,9.2
+94,Olivia Stone,16,Female,Riverbend,11th,7.5,5.5,78,4,0.5,6,5,6,1,2.0,150,15,2.0,4.5,1.0,Gaming,5,9.0,7.1
+95,Elara Vance,16,Female,Silverstream,10th,8.5,7.0,75,5,1.0,6,5,6,1,2.1,120,15,2.0,4.5,1.0,Gaming,5,10.5,7.2
+96,Ethan Miller,16,Male,Greenfield,11th,7.5,6.0,88,7,1.5,3,2,8,1,2.5,80,15,2.1,4.0,1.4,Gaming,8,10.5,3.2
+97,Caleb Walker,16,Male,Starfall,11th,7.5,5.2,75,5,1.2,6,5,6,0,2.1,120,15,4.5,2.0,1.0,Social Media,6,9.0,7.1
+98,Chloe Adams,16,Female,Silverstream,11th,10.5,5.5,55,3,0.2,8,9,3,0,3.5,180,15,1.2,7.8,0.5,Gaming,4,12.0,9.5
+99,Anya Petrova,16,Female,Riverbend,11th,6.5,7.1,88,7,1.2,3,2,8,0,2.2,80,15,1.1,3.5,1.9,Gaming,8,8.2,3.1
+100,Ethan Thompson,16,Male,Greenfield,11th,4.5,7.2,75,8,0.5,3,3,6,0,0.9,60,8,2.5,0.5,1.0,Social Media,7,6.0,3.2
+101,Eleanor Vance,16,Female,Clearwater,11th,7.5,5.8,88,5,1.2,6,5,8,1,2.5,150,15,3.2,1.8,2.5,Education,6,9.2,6.2
+102,Olivia Bennett,16,Female,Greenfield,11th,4.5,7.1,88,7,1.2,4,3,8,0,0.5,55,8,2.8,0.5,1.2,Social Media,7,5.8,2.5
+103,Ava Thompson,16,Female,Ironridge,11th,9.5,5.0,75,3,0.5,8,7,6,1,3.5,150,15,2.5,1.0,6.0,Education,4,12.0,8.5
+104,Damon Blackwood,16,Male,Clearwater,10th,7.5,5.0,72,4,1.2,6,5,6,1,2.5,150,15,4.0,1.0,0.5,Social Media,5,9.0,7.1
+105,Eleanor Hawthorne,16,Female,Riverbend,11th,7.5,5.8,72,4,0.5,6,5,6,0,2.5,150,18,5.0,1.2,1.3,Social Media,5,10.2,7.1
+106,Ethan Carter,16,Male,Starfall,11th,7.5,6.1,75,4,0.5,7,5,6,1,2.5,120,15,2.1,4.5,0.9,Gaming,5,10.2,7.1
+107,Chloe Peterson,14,Female,Greenfield,9th,4.5,7.0,88,7,1.2,3,2,8,0,1.0,60,8,2.5,0.5,1.0,Social Media,8,5.5,2.5
+108,Caleb Peterson,14,Male,Riverbend,9th,6.5,7.0,88,8,1.0,3,2,7,0,0.5,75,10,1.5,4.0,1.0,Gaming,8,9.0,3.1
+109,Isabella Chen,16,Female,Ironridge,11th,7.5,5.0,75,4,0.5,6,5,6,0,2.5,150,15,5.0,1.0,0.5,Social Media,5,9.0,5.5
+110,Liam Thompson,16,Male,Riverbend,10th,7.5,5.8,70,2,0.5,7,6,4,0,2.1,120,15,1.5,5.0,1.0,Gaming,3,9.5,7.2
+111,Willow Hayes,14,Female,Ironridge,9th,7.1,5.8,75,4,0.5,6,5,6,0,2.5,120,10,4.5,0.8,1.0,Social Media,5,9.5,6.2
+112,Aurora Bellweather,16,Female,Starfall,11th,6.5,5.8,75,5,0.5,6,5,6,0,2.5,120,15,4.2,0.5,0.3,Social Media,5,8.0,7.2
+113,Ethan Miller,16,Male,Riverbend,11th,8.5,7.0,75,4,1.2,6,5,6,0,2.5,120,15,2.0,3.0,3.5,Education,5,10.0,5.5
+114,Caleb Hayes,16,Male,Riverbend,10th,7.5,5.5,70,4,1.2,6,5,4,0,2.1,120,15,3.5,2.0,1.0,Browsing,5,9.0,5.5
+115,Chloe Davies,16,Female,Greenfield,11th,9.5,6.0,75,3,0.5,6,5,7,0,3.5,150,15,1.2,6.0,0.3,Gaming,5,11.2,7.1
+116,Kai Ito,14,Other,Sunhaven,9th,3.5,7.0,85,7,1.2,3,2,8,0,0.5,60,10,1.0,0.5,2.0,Other,8,5.0,2.1
+117,Liam Thompson,16,Male,Starfall,11th,6.5,7.0,75,5,0.5,7,6,5,0,2.5,120,15,4.0,0.5,0.0,Social Media,6,9.0,5.5
+118,Kai Chen,16,Other,Sunhaven,11th,4.5,7.0,75,7,1.2,4,3,6,0,1.5,70,15,2.5,0.8,1.2,Social Media,8,6.0,3.1
+119,Aurora Hayes,14,Female,Silverstream,9th,3.5,8.2,92,8,1.5,3,2,8,0,0.5,60,15,2.5,0.0,0.5,Social Media,8,4.5,2.3
+120,Caleb Jenkins,17,Male,Portsmith,11th,9.5,5.0,65,3,0.5,9,9,4,0,2.5,180,15,1.0,2.0,6.5,Education,2,11.0,8.9
+121,Chloe Evans,16,Female,Starfall,11th,4.5,7.0,88,7,1.2,3,2,8,0,0.5,75,10,3.5,0.5,0.5,Social Media,8,6.0,2.1
+122,Leo Thompson,16,Male,Greenfield,11th,7.2,5.5,75,5,1.2,6,5,6,1,2.5,120,15,2.0,1.5,0.8,Browsing,5,9.0,6.5
+123,Ethan Baker,16,Male,Aethelgard,11th,7.5,5.0,78,5,1.2,6,5,6,0,2.5,150,15,4.5,0.0,1.0,Social Media,7,9.0,7.2
+124,Chloe Evans,16,Female,Riverbend,11th,7.5,6.0,88,5,0.5,6,5,8,0,2.0,120,15,2.5,4.0,1.0,Gaming,6,9.0,7.2
+125,Chloe Evans,14,Female,Starfall,9th,4.5,7.0,75,8,1.2,3,3,6,1,1.5,80,10,2.0,0.5,0.2,Social Media,8,5.5,2.5
+126,Ethan Miller,16,Male,Riverbend,11th,7.5,5.8,75,4,0.5,6,5,3,1,2.5,120,15,4.5,2.0,0.9,Social Media,5,9.2,7.1
+127,Ethan Walker,16,Male,Clearwater,10th,4.5,7.0,85,5,1.2,3,2,8,1,1.0,50,10,0.5,3.0,1.0,Gaming,8,6.5,2.5
+128,Caleb Thompson,16,Male,Riverbend,10th,4.5,7.0,88,5,1.0,3,2,8,1,1.0,60,8,1.5,2.5,0.5,Gaming,6,6.5,3.2
+129,Jasper Stone,16,Male,Starfall,11th,6.5,7.0,75,5,0.5,6,5,6,0,2.5,110,15,3.0,2.0,1.0,Browsing,5,9.0,5.5
+130,Astrid Olsen,16,Female,Aethelgard,11th,10.5,5.1,55,3,0.2,9,8,3,0,3.5,180,18,7.2,0.5,0.3,Social Media,2,12.0,9.5
+131,Ethan Parker,16,Male,Starfall,11th,10.5,5.2,70,3,0.0,9,8,4,0,3.5,180,18,8.5,0.5,1.5,Social Media,2,14.0,9.2
+132,Sarah Jenkins,16,Female,Starfall,10th,10.5,5.0,65,3,0.5,8,9,4,0,3.5,180,20,1.5,7.0,2.0,Gaming,3,13.0,8.5
+133,Ava Thompson,16,Female,Riverbend,11th,9.5,6.0,72,3,0.5,6,5,6,1,2.5,150,15,1.2,5.5,1.0,Gaming,5,10.5,7.1
+134,Anya Petrova,16,Female,Clearwater,11th,3.5,7.2,92,9,1.5,3,2,8,0,0.5,80,10,2.5,0.2,0.1,Social Media,9,4.2,1.5
+135,Maya Chen,16,Female,Sunhaven,10th,9.5,5.8,65,3,0.5,8,7,4,0,2.5,180,15,6.5,1.0,0.2,Social Media,3,11.0,9.2
+136,Ethan Davies,16,Male,Northwood,11th,9.5,5.0,65,3,0.5,8,7,4,0,3.5,180,18,7.5,1.5,0.5,Social Media,3,11.0,9.2
+137,Ethan Walker,16,Male,Starfall,11th,8.5,5.2,75,4,1.1,7,6,5,1,2.5,120,15,3.2,2.1,1.0,Other,5,9.0,6.2
+138,Leo Patterson,14,Male,Greenfield,9th,4.5,7.0,88,7,1.2,3,2,8,1,0.5,50,8,0.5,0.1,3.9,Education,8,6.0,2.1
+139,Ethan Carter,16,Male,Greenfield,10th,9.8,5.5,65,3,0.2,9,8,4,0,4.5,180,20,7.5,1.0,1.3,Social Media,3,11.5,9.2
+140,Chloe Miller,16,Female,Starfall,11th,7.5,5.8,78,5,1.2,6,5,6,0,2.1,120,15,3.5,2.0,1.0,Browsing,5,9.0,7.2
+141,Ethan Miller,17,Male,Riverbend,11th,9.8,5.5,55,3,0.2,9,8,4,0,3.2,180,18,6.5,2.0,1.3,Social Media,2,11.5,8.9
+142,Chloe Davis,16,Female,Greenfield,11th,9.5,5.8,88,7,1.2,6,5,8,0,2.5,150,15,7.2,0.5,1.8,Social Media,8,12.0,7.5
+143,Willow Sterling,16,Female,Ironridge,11th,11.5,5.8,72,4,0.5,8,7,3,0,3.2,180,20,7.5,1.2,0.3,Social Media,3,13.0,9.2
+144,Ethan Hayes,16,Male,Portsmith,11th,8.5,5.0,75,3,0.5,7,6,4,0,2.5,150,15,3.2,4.5,0.8,Gaming,5,10.0,6.5
+145,Elara Vance,16,Female,Sunhaven,11th,9.5,5.0,65,3,0.5,8,7,4,0,2.5,150,18,7.5,0.0,0.0,Social Media,3,11.0,9.2
+146,Elara Vance,16,Female,Greenfield,11th,7.5,5.8,75,4,1.2,6,5,6,1,2.3,110,15,2.0,4.5,1.0,Gaming,5,9.5,7.2
+147,Isabelle Dubois,16,Female,Silverstream,11th,9.5,5.0,75,3,0.2,8,7,4,0,2.5,180,15,3.0,2.0,4.5,Education,2,10.0,9.0
+148,Leo Carter,16,Male,Clearwater,10th,8.5,7.0,75,4,0.5,6,5,6,0,2.0,150,18,2.5,4.0,0.5,Gaming,5,11.0,7.2
+149,Ethan Baker,16,Male,Sunhaven,10th,7.5,6.0,75,5,1.2,6,5,6,0,2.5,150,18,1.5,0.5,5.0,Education,7,9.0,7.2
+150,Olivia Bennett,13,Female,Aethelgard,8th,3.5,7.0,88,7,1.5,3,2,8,1,1.0,45,8,0.5,2.0,0.0,Gaming,8,5.0,2.5
+151,Willow Thompson,16,Female,Starfall,11th,7.5,5.0,78,4,0.5,7,6,5,0,2.5,120,15,4.2,0.1,0.2,Social Media,5,9.0,5.5
+152,Olivia Thompson,16,Female,Greenfield,11th,9.5,5.0,72,3,0.5,7,6,4,0,3.5,150,18,1.5,6.0,2.0,Gaming,4,10.5,8.5
+153,Chloe Davis,16,Female,Sunhaven,11th,8.5,6.0,75,4,0.5,6,5,6,0,2.5,110,15,2.0,4.5,1.0,Gaming,5,10.2,7.1
+154,Anya Petrova,16,Female,Greenfield,11th,4.5,7.2,92,7,1.2,3,3,8,1,0.5,50,18,0.8,0.5,3.2,Education,8,6.0,2.5
+155,Alex Chen,16,Other,Starfall,11th,6.5,5.8,75,4,0.5,6,5,6,0,2.5,80,10,4.0,0.5,0.2,Social Media,5,9.0,5.5
+156,Elara Thorne,16,Female,Aethelgard,11th,11.5,5.2,65,3,0.0,9,8,4,0,3.5,180,20,8.5,1.0,1.0,Social Media,2,10.2,9.5
+157,Ethan Miller,17,Male,Greenfield,11th,7.8,5.5,72,4,0.5,7,6,5,0,2.5,150,15,4.5,1.0,0.8,Social Media,5,10.5,6.2
+158,Luna Sterling,16,Female,Starfall,11th,7.5,5.5,78,5,0.5,7,6,5,0,2.1,150,18,5.0,1.0,0.5,Social Media,8,9.0,7.2
+159,Aria Chen,16,Female,Clearwater,11th,10.5,5.2,78,3,0.2,9,8,6,0,3.5,180,15,7.2,1.1,0.2,Social Media,4,13.2,9.5
+160,Quinn Sterling,16,Other,Aethelgard,11th,10.5,5.5,65,3,0.5,8,9,4,0,3.5,190,20,8.5,1.0,0.1,Social Media,2,12.0,9.5
+161,Olivia Chen,16,Female,Greenfield,11th,7.5,5.5,78,4,1.2,6,5,6,0,2.1,120,15,4.5,1.0,1.2,Social Media,6,9.0,7.2
+162,Olivia Thompson,16,Female,Clearwater,10th,8.5,6.0,75,5,0.5,6,5,6,1,2.0,120,15,5.0,3.0,0.5,Gaming,4,11.2,5.8
+163,Isabelle Dubois,14,Female,Aethelgard,9th,7.5,5.8,75,4,0.5,6,5,6,0,2.5,120,15,2.0,3.5,0.5,Gaming,5,9.2,5.8
+164,Ethan Miller,14,Male,Portsmith,9th,7.5,5.5,78,5,1.5,6,5,5,1,2.5,120,15,2.0,3.0,1.0,Browsing,6,10.2,5.5
+165,Ethan Miller,16,Male,Northwood,11th,9.5,5.0,62,3,0.3,9,8,4,0,2.5,180,15,6.5,1.0,2.0,Social Media,3,11.0,9.2
+166,Ethan Vance,17,Male,Ironridge,11th,10.5,5.2,78,4,0.5,7,6,5,0,2.5,180,18,1.2,0.5,8.8,Education,3,13.2,9.1
+167,Ethan Thompson,16,Male,Northwood,11th,7.5,5.8,75,4,0.5,6,5,5,0,2.0,120,15,4.5,1.0,0.3,Social Media,6,9.0,6.2
+168,Isabelle Dubois,16,Female,Silverstream,11th,7.5,6.0,75,5,0.5,6,5,6,0,2.5,120,15,5.0,1.0,0.8,Social Media,6,9.0,7.2
+169,Isabella Chen,14,Female,Riverbend,9th,3.5,7.2,88,8,1.2,4,3,8,0,0.8,65,10,2.5,0.5,0.5,Social Media,9,4.8,2.1
+170,Lily Chen,16,Female,Sunhaven,10th,7.5,5.8,72,5,1.2,6,5,6,0,2.5,150,15,4.0,1.0,2.0,Browsing,6,9.2,6.2
+171,Leo Thompson,16,Male,Starfall,11th,7.5,5.8,75,4,0.5,6,5,6,0,2.5,150,15,5.2,1.0,0.8,Social Media,5,9.2,7.0
+172,Ethan Miller,16,Male,Portsmith,10th,7.5,6.0,75,4,1.0,6,5,6,0,2.5,150,15,4.0,2.0,1.0,Social Media,5,10.0,7.2
+173,Anya Petrova,16,Female,Ironridge,11th,10.5,5.0,72,2,0.2,8,9,3,0,2.5,180,20,7.2,1.1,1.2,Social Media,3,14.2,9.5
+174,Ivy Bennett,16,Female,Sunhaven,10th,9.5,5.5,75,4,1.0,6,5,6,0,2.5,150,15,2.5,0.5,1.0,Browsing,5,11.0,7.3
+175,Olivia Bellweather,16,Female,Riverbend,11th,7.5,5.5,78,5,1.2,6,5,6,0,2.5,120,15,5.0,1.0,1.5,Social Media,6,9.0,7.1
+176,Aurora Vance,16,Female,Portsmith,11th,7.5,5.5,78,5,0.5,6,5,6,0,2.5,120,15,5.0,1.0,1.5,Social Media,6,9.0,7.1
+177,Liam O'Connell,16,Male,Ironridge,11th,4.5,7.1,88,7,1.2,3,2,8,1,1.5,80,8,2.8,0.5,1.2,Social Media,8,6.5,3.2
+178,Caleb Thompson,16,Male,Riverbend,11th,10.5,5.0,55,3,0.3,9,8,4,0,2.5,180,20,6.5,0.0,0.0,Social Media,3,12.5,9.5
+179,Marcus Chen,17,Male,Northwood,11th,7.5,5.0,65,4,0.5,7,6,5,0,2.5,150,15,2.1,4.5,0.9,Gaming,5,10.2,6.3
+180,Olivia Thompson,16,Female,Greenfield,11th,7.5,5.8,78,7,1.2,6,5,8,0,2.0,150,15,5.0,0.8,1.7,Social Media,6,9.0,7.2
+181,Eliza Thorne,16,Female,Clearwater,11th,6.5,7.0,88,7,1.2,4,3,8,1,2.5,80,15,2.0,3.5,1.0,Gaming,8,8.5,2.8
+182,Isabella Chen,16,Female,Ironridge,11th,4.5,7.0,92,8,1.5,3,2,8,0,0.5,50,8,2.8,0.5,0.2,Social Media,9,5.5,2.5
+183,Alex Chen,16,Other,Riverbend,10th,7.5,5.5,78,4,0.5,7,6,5,0,2.1,120,15,5.2,0.8,0.3,Social Media,5,9.0,7.2
+184,Chloe Williams,16,Female,Clearwater,11th,8.5,5.0,75,3,0.5,6,5,6,0,2.0,120,15,5.0,2.0,0.5,Social Media,5,9.0,6.5
+185,Chloe Adams,16,Female,Ironridge,11th,6.5,7.0,88,7,1.2,3,2,8,0,1.5,85,10,0.5,0.0,5.0,Education,8,9.0,2.3
+186,Ethan Davies,16,Male,Northwood,11th,4.5,7.0,92,7,1.2,3,2,8,0,0.5,55,10,1.0,0.5,3.0,Education,8,6.5,2.5
+187,Chloe Bennett,16,Female,Starfall,11th,9.5,5.0,65,3,0.2,8,7,4,0,3.5,180,15,7.5,0.5,0.3,Social Media,3,11.0,9.2
+188,Caleb Thompson,16,Male,Ironridge,10th,8.5,7.0,75,4,1.5,6,5,6,0,2.5,120,15,5.5,2.0,1.0,Social Media,5,10.5,6.2
+189,Leo Vance,16,Male,Starfall,11th,11.5,5.0,55,3,0.5,9,10,3,0,3.5,180,20,3.5,4.0,0.5,Other,2,14.0,9.5
+190,Elara Vance,16,Female,Riverbend,11th,4.5,7.2,88,7,1.5,3,2,8,1,0.5,60,10,1.2,0.5,2.8,Education,8,5.5,3.2
+191,Jaxson Fletcher,16,Male,Aethelgard,11th,7.2,5.5,72,4,0.5,7,6,5,0,2.1,150,18,4.5,1.1,0.4,Social Media,5,9.5,6.5
+192,Luna Vance,16,Female,Sunhaven,11th,9.5,7.0,78,4,1.2,6,5,8,1,2.5,120,15,2.0,5.5,2.0,Gaming,6,11.0,7.2
+193,Lily Peterson,16,Female,Sunhaven,11th,10.5,5.2,75,5,0.5,8,7,4,0,3.5,180,20,6.2,0.0,1.3,Browsing,5,12.1,9.5
+194,Liam Thompson,14,Male,Greenfield,9th,4.5,7.2,78,5,1.2,4,3,6,1,1.5,110,8,1.1,2.8,0.6,Gaming,8,6.0,3.5
+195,Chloe Davis,16,Female,Greenfield,11th,10.5,5.0,65,3,0.2,8,8,4,0,4.5,180,18,2.1,7.4,1.0,Gaming,3,14.2,9.1
+196,Ethan Miller,14,Male,Greenfield,9th,4.5,6.0,78,5,1.5,3,2,6,0,0.5,60,8,0.8,3.0,0.7,Gaming,8,6.5,2.5
+197,Willow Hayes,16,Female,Aethelgard,11th,7.5,5.0,72,4,1.2,7,6,5,1,2.5,150,18,3.0,2.0,0.5,Other,5,10.2,5.5
+198,Isabelle Dubois,16,Female,Starfall,11th,6.8,5.5,75,4,0.5,6,5,6,0,1.2,110,15,2.0,3.5,1.3,Gaming,5,8.2,7.5
+199,Ava Thompson,16,Female,Ironridge,11th,9.5,5.0,65,3,0.2,8,7,4,0,3.5,180,18,2.1,6.5,0.9,Gaming,4,11.0,9.1
+200,Ethan Miller,16,Male,Greenfield,10th,7.5,5.8,72,4,0.5,7,6,5,0,2.5,150,15,4.2,1.0,0.3,Social Media,6,9.0,7.1
+201,Isabella Chen,16,Female,Northwood,11th,7.5,5.8,78,5,1.2,6,5,6,1,2.5,120,10,4.0,2.0,1.0,Browsing,6,9.2,5.0
+202,Clara Davies,16,Female,Sunhaven,11th,7.5,5.0,72,8,0.5,6,5,6,0,2.5,150,18,4.2,0.5,0.8,Social Media,5,9.0,5.5
+203,Caleb Sterling,16,Male,Ironridge,11th,9.5,5.0,55,2,0.5,8,9,3,0,3.5,180,15,7.2,1.0,0.3,Social Media,4,12.0,9.2
+204,Caleb Thompson,16,Male,Portsmith,11th,4.5,7.2,88,7,1.2,3,2,8,0,1.5,80,10,2.0,0.5,2.0,Social Media,8,6.0,2.5
+205,Leo Thompson,16,Male,Sunhaven,11th,6.5,5.5,78,5,1.2,6,5,6,1,2.0,120,15,1.5,1.0,4.0,Education,6,8.0,6.5
+206,Isabella Davies,16,Female,Riverbend,11th,10.5,5.0,65,3,0.5,8,7,4,0,3.5,180,18,7.5,1.0,0.5,Social Media,4,12.0,9.2
+207,Ethan Bennett,16,Male,Clearwater,10th,9.5,5.0,65,3,0.2,8,8,3,0,3.5,180,15,4.0,5.0,0.5,Gaming,2,12.0,9.2
+208,Aurora Vance,16,Female,Starfall,11th,8.5,5.0,75,4,0.2,6,5,6,0,2.5,120,15,1.0,5.5,0.5,Gaming,5,10.2,5.9
+209,Ethan Miller,16,Male,Sunhaven,11th,7.5,6.0,78,4,0.5,6,5,6,0,2.0,120,15,2.1,4.5,0.9,Gaming,5,9.2,7.1
+210,Ethan Miller,16,Male,Northwood,10th,6.5,7.0,75,5,1.0,6,5,6,0,2.5,120,15,4.0,0.5,1.0,Social Media,5,9.0,7.2
+211,Olivia Chen,14,Female,Ironridge,9th,4.5,7.0,88,7,1.2,3,3,8,0,1.0,60,10,2.8,0.0,0.2,Social Media,8,5.5,2.5
+212,Liam Thompson,16,Male,Greenfield,10th,4.5,7.1,88,7,1.2,2,2,8,1,1.5,120,15,2.5,0.5,1.5,Social Media,8,6.0,2.5
+213,Ethan Carter,16,Male,Starfall,11th,7.5,6.0,78,5,1.2,6,5,7,0,2.5,150,15,1.0,0.5,6.0,Education,6,9.0,5.5
+214,Ethan Miller,16,Male,Greenfield,10th,5.5,7.0,85,7,1.2,3,2,8,1,2.0,150,15,1.5,3.0,1.0,Gaming,8,7.5,3.5
+215,Willow Sterling,16,Female,Clearwater,11th,10.5,5.0,55,3,0.5,8,9,4,0,3.5,180,18,1.2,7.8,0.1,Gaming,3,14.2,9.2
+216,Ethan Miller,16,Male,Sunhaven,11th,7.5,5.8,75,4,0.5,6,5,6,0,2.1,120,15,4.2,0.8,1.0,Browsing,5,9.0,7.2
+217,Ethan Foster,16,Male,Starfall,10th,9.5,5.0,55,3,0.2,9,8,3,0,3.0,180,15,2.0,6.5,1.0,Gaming,2,11.0,8.5
+218,Ethan Miller,16,Male,Greenfield,11th,7.5,5.5,78,5,1.2,6,5,6,1,2.5,120,15,3.0,1.5,3.0,Education,6,10.2,6.4
+219,Isabella Chen,14,Female,Silverstream,9th,6.1,7.0,75,7,1.2,3,2,6,0,1.1,65,10,3.5,0.5,0.1,Social Media,8,8.2,2.5
+220,Leo Thompson,16,Male,Greenfield,10th,8.5,5.5,78,4,1.2,7,6,5,0,2.5,120,15,5.5,1.0,1.0,Social Media,6,10.0,6.2
+221,Isabelle Dubois,16,Female,Clearwater,10th,10.5,5.2,72,3,0.2,8,7,4,0,3.5,180,18,2.1,6.5,0.0,Gaming,4,14.2,9.5
+222,Elara Vance,16,Female,Riverbend,11th,9.5,5.0,62,3,0.5,8,7,4,0,3.5,180,15,6.0,1.0,2.5,Social Media,3,12.0,9.2
+223,Maya Dubois,16,Female,Clearwater,11th,9.5,5.8,65,3,0.5,9,8,4,0,3.5,180,20,6.5,1.0,2.0,Social Media,2,11.0,9.2
+224,Liam Thompson,16,Male,Greenfield,11th,11.5,5.1,55,2,0.2,9,8,4,0,3.5,180,20,8.5,1.0,0.5,Social Media,3,13.0,9.2
+225,Isla Bennett,16,Female,Ironridge,11th,4.5,6.2,75,7,1.2,4,3,8,1,1.5,150,15,2.8,0.5,0.2,Social Media,6,5.5,3.2
+226,Liam Carter,16,Male,Ironridge,10th,10.5,5.5,65,3,0.5,8,7,4,0,3.5,180,18,7.5,1.2,0.1,Social Media,3,14.2,9.1
+227,Chloe Thompson,16,Female,Ironridge,10th,7.5,5.8,72,4,0.5,6,5,5,0,2.5,120,15,2.2,4.5,0.8,Gaming,6,9.2,7.1
+228,Alice Brooks,13,Female,Silverstream,8th,3.5,7.0,75,4,1.2,3,2,8,0,0.5,75,8,0.5,2.0,0.5,Gaming,8,4.2,2.8
+229,Elara Vance,16,Female,Riverbend,11th,7.5,7.0,92,5,1.2,3,2,8,1,2.0,75,15,1.0,4.5,2.0,Gaming,8,9.0,3.5
+230,Caleb Thompson,16,Male,Northwood,10th,8.5,7.1,78,4,1.2,6,5,7,1,1.5,110,15,2.0,2.5,4.0,Education,6,11.0,6.5
+231,Isabella Diaz,16,Female,Greenfield,11th,10.5,5.1,45,2,0.1,9,9,3,0,3.5,180,15,2.5,6.0,2.0,Gaming,2,11.2,9.5
+232,Ethan Miller,16,Male,Riverbend,11th,9.5,5.5,55,3,0.2,8,9,3,0,3.5,180,15,6.5,1.0,0.5,Social Media,2,11.0,9.1
+233,Elara Vance,16,Female,Starfall,10th,8.5,7.0,75,4,0.5,7,6,5,1,2.5,150,18,2.0,4.5,1.0,Gaming,5,10.0,6.2
+234,Scarlett Vance,16,Female,Ironridge,11th,4.5,7.0,88,7,1.0,3,2,8,1,1.2,60,15,0.5,3.0,0.8,Gaming,8,6.5,3.2
+235,Elara Vance,16,Female,Greenfield,11th,4.5,7.2,95,7,1.1,2,1,8,1,0.5,60,10,0.5,0.2,3.8,Education,9,5.5,2.5
+236,Ethan Blackwood,17,Male,Sunhaven,11th,10.5,5.0,75,3,0.5,8,7,4,0,3.5,180,15,0.0,3.0,7.5,Education,3,12.0,9.2
+237,Anya Petrova,16,Female,Silverstream,11th,9.8,5.5,62,3,0.2,9,8,5,0,4.5,180,18,7.5,0.5,1.8,Social Media,4,12.5,9.2
+238,Ethan Miller,16,Male,Silverstream,11th,6.5,5.5,75,4,0.5,6,5,5,0,2.5,110,15,2.0,3.5,1.0,Gaming,6,9.0,7.2
+239,Miles Corbin,14,Male,Ironridge,9th,3.5,7.0,88,7,1.2,3,2,8,1,0.5,45,10,2.0,0.5,0.0,Social Media,8,5.0,2.5
+240,Jackson Sterling,16,Male,Starfall,11th,9.5,5.5,72,3,0.2,9,8,4,0,2.5,180,18,2.1,6.5,0.9,Gaming,3,12.0,9.1
+241,Aurora Vance,16,Female,Riverbend,11th,4.5,7.2,88,8,1.2,3,2,8,0,0.5,60,10,1.2,0.3,0.5,Browsing,9,6.2,2.1
+242,Ethan Miller,16,Male,Sunhaven,10th,7.5,5.8,75,5,1.2,6,5,5,1,2.5,120,15,4.0,0.5,2.0,Browsing,6,10.2,7.1
+243,Ava Thompson,16,Female,Starfall,11th,10.5,5.0,75,3,0.5,8,7,4,0,3.0,180,19,7.5,0.0,0.0,Social Media,3,12.0,9.2
+244,Willow Grant,16,Female,Ironridge,11th,7.5,5.0,72,4,0.5,7,6,5,0,2.5,150,15,1.0,5.8,0.7,Gaming,5,10.5,7.2
+245,Sarah Chen,16,Female,Clearwater,10th,7.8,5.5,75,4,0.5,6,5,6,0,2.5,120,18,1.2,4.5,0.8,Gaming,4,9.5,7.1
+246,Ethan Miller,16,Male,Silverstream,11th,4.5,7.2,88,7,1.5,3,2,8,1,2.1,75,15,1.2,0.5,2.3,Browsing,8,6.1,2.5
+247,Ethan Miller,16,Male,Greenfield,11th,10.5,5.8,72,3,0.5,7,8,4,0,3.5,150,18,7.2,1.0,0.3,Social Media,3,12.0,9.5
+248,Elara Vance,16,Female,Starfall,11th,9.5,5.0,55,3,0.2,9,8,4,0,3.5,180,20,2.0,6.5,1.0,Gaming,2,12.0,9.2
+249,Caleb Peterson,17,Male,Starfall,11th,10.5,5.0,75,3,0.5,8,7,4,0,3.5,150,20,1.0,8.5,0.5,Gaming,4,12.0,9.5
+250,Chloe Davis,16,Female,Riverbend,11th,9.5,5.3,62,3,0.2,8,7,4,0,3.2,180,20,7.5,0.5,0.0,Social Media,3,11.2,9.2
+251,Ethan Walker,16,Male,Northwood,10th,4.5,7.0,85,7,1.5,3,2,8,1,1.2,80,15,1.0,2.5,1.0,Gaming,6,6.0,2.0
+252,Luna Vance,16,Female,Starfall,11th,7.5,5.0,72,4,0.5,6,5,5,0,2.5,150,18,2.0,1.0,1.5,Other,6,9.0,6.1
+253,Elara Vance,14,Female,Riverbend,9th,3.5,7.0,88,7,1.2,3,2,8,1,0.9,55,10,2.0,0.5,0.0,Social Media,8,4.8,2.5
+254,Kai Chen,16,Other,Starfall,11th,9.5,6.0,55,3,0.5,8,9,3,0,3.5,180,20,6.0,1.5,2.0,Browsing,4,13.5,9.2
+255,Ethan Sullivan,16,Male,Riverbend,11th,3.5,7.0,88,7,1.2,2,1,8,0,1.0,85,10,2.5,0.5,0.5,Social Media,8,4.1,2.1
+256,Chloe Davies,16,Female,Ironridge,11th,6.7,5.8,75,5,0.5,6,5,6,0,2.5,150,15,4.1,0.5,1.1,Browsing,6,9.2,5.7
+257,Ethan Miller,16,Male,Sunhaven,10th,2.5,7.0,85,7,1.2,3,2,8,1,0.5,50,8,1.8,0.2,0.5,Social Media,8,4.0,2.1
+258,Caleb Thompson,16,Male,Clearwater,11th,7.5,5.5,75,5,1.2,7,6,6,1,2.5,150,15,5.0,1.1,0.9,Social Media,5,9.0,6.5
+259,Elara Vance,16,Female,Aethelgard,10th,9.5,5.5,75,3,0.5,7,8,4,0,3.5,180,20,1.0,0.5,8.0,Education,2,12.0,9.2
+260,Ethan Carter,16,Male,Riverbend,10th,7.5,5.5,78,4,0.5,6,5,6,0,2.5,150,18,2.0,4.5,1.0,Gaming,5,9.0,7.2
+261,Jasper Brooks,16,Male,Aethelgard,11th,4.5,7.0,88,7,1.2,3,2,8,0,0.5,75,8,1.2,0.5,2.8,Education,8,6.5,2.5
+262,Elara Vance,16,Female,Greenfield,11th,7.8,5.5,88,5,1.2,6,5,8,0,2.1,110,15,2.5,0.5,4.8,Education,6,9.5,6.5
+263,Elias Vance,16,Male,Aethelgard,10th,4.5,7.2,75,5,1.2,6,5,6,1,1.5,110,15,1.8,1.0,1.7,Education,6,6.5,7.1
+264,Maya Chen,16,Female,Starfall,11th,7.5,5.0,78,4,0.5,6,5,6,0,2.1,120,15,2.0,4.0,1.0,Gaming,5,9.5,7.2
+265,Ava Thompson,16,Female,Ironridge,11th,9.5,5.1,65,3,0.2,8,9,4,0,3.5,180,15,2.0,6.8,0.7,Gaming,3,11.2,9.1
+266,Caleb Ashton,16,Male,Starfall,10th,8.5,5.9,75,3,0.2,7,6,5,0,2.5,120,15,2.1,5.0,1.4,Gaming,4,9.2,7.1
+267,Elara Vance,16,Female,Starfall,11th,7.5,5.8,78,4,1.2,6,5,8,0,2.1,120,15,2.0,1.0,4.5,Education,6,10.2,7.1
+268,Olivia Chen,16,Female,Ironridge,10th,8.5,7.0,88,7,1.2,4,3,8,1,2.5,150,15,5.5,1.0,2.0,Social Media,8,10.2,7.2
+269,Ethan Miller,16,Male,Starfall,11th,4.5,7.2,92,8,1.5,3,2,9,1,1.2,85,10,2.1,0.5,1.9,Social Media,8,6.0,3.5
+270,Clara Davies,16,Female,Ironridge,11th,7.5,5.8,78,5,1.2,6,5,6,0,2.1,110,15,2.5,1.0,4.0,Education,5,9.0,5.2
+271,Ethan Carter,16,Male,Clearwater,10th,7.5,7.0,75,4,0.5,6,5,6,1,2.5,120,18,2.1,4.5,0.9,Gaming,5,9.2,6.5
+272,Elara Vance,16,Other,Aethelgard,11th,8.5,6.0,75,4,0.5,7,6,5,0,2.5,150,18,2.0,3.0,3.5,Education,4,10.0,6.5
+273,Lila Chen,14,Female,Clearwater,9th,7.5,5.5,78,5,1.2,6,5,8,1,2.0,110,15,4.5,1.0,0.5,Social Media,6,9.0,7.2
+274,Anya Sharma,16,Female,Sunhaven,11th,4.5,7.1,88,7,1.2,3,2,8,0,0.5,70,15,0.9,0.5,0.1,Other,9,6.2,2.5
+275,Leo Mitchell,16,Male,Northwood,11th,9.5,5.8,75,3,0.5,8,7,4,0,2.5,180,18,1.2,1.0,7.3,Education,3,11.0,9.2
+276,Chloe Evans,14,Female,Greenfield,9th,3.5,7.0,75,7,1.2,3,2,6,0,0.5,80,10,0.5,2.0,1.0,Gaming,8,5.0,2.5
+277,Aurora Hayes,16,Female,Starfall,11th,7.5,5.8,72,4,0.5,6,5,6,0,2.2,140,15,1.2,4.5,0.8,Gaming,5,10.2,7.2
+278,Ethan Carter,16,Male,Greenfield,10th,9.5,5.5,75,3,0.5,8,9,4,1,3.2,180,15,2.5,1.8,5.2,Education,3,11.5,8.9
+279,Anya Petrova,16,Female,Starfall,11th,7.8,6.0,75,4,0.5,6,5,6,1,2.5,120,15,2.0,3.5,1.0,Gaming,5,9.5,7.2
+280,Caleb Foster,16,Male,Starfall,10th,8.5,6.0,75,5,1.2,6,5,6,0,2.5,120,15,4.5,2.0,1.0,Social Media,5,10.0,5.8
+281,Anya Sharma,14,Female,Starfall,9th,3.2,7.8,88,8,1.5,3,2,8,0,1.5,65,7,2.5,0.1,0.3,Social Media,9,4.5,2.3
+282,Leo Thompson,16,Male,Silverstream,11th,4.5,7.0,88,8,1.2,3,2,8,1,1.0,60,15,2.8,0.7,1.0,Social Media,9,6.0,2.5
+283,Ethan Parker,16,Male,Clearwater,11th,4.5,7.0,88,7,1.2,3,2,8,1,1.5,70,10,1.0,2.5,1.0,Gaming,8,6.0,3.2
+284,Zara Blackwood,16,Female,Aethelgard,11th,10.5,5.5,88,3,0.3,7,6,5,0,2.5,180,18,1.8,0.5,8.2,Education,4,12.0,9.1
+285,Ethan Miller,16,Male,Northwood,11th,9.5,5.2,65,3,0.0,9,8,4,0,3.5,180,20,2.5,6.0,1.0,Gaming,3,11.2,9.5
+286,Aurora Chen,16,Female,Sunhaven,11th,10.5,5.0,75,3,0.5,8,8,4,0,2.5,180,15,1.5,8.0,1.0,Gaming,3,13.5,9.5
+287,Caleb Vance,16,Male,Aethelgard,11th,7.5,5.5,65,3,0.5,7,6,4,1,2.5,150,18,5.2,0.8,1.5,Social Media,5,9.0,7.2
+288,Ethan Turner,16,Male,Greenfield,10th,8.1,5.5,78,5,1.2,6,5,6,1,2.5,120,15,2.0,1.0,1.1,Browsing,5,9.0,7.5
+289,Olivia Thompson,16,Female,Greenfield,11th,7.5,6.0,88,7,1.2,4,3,8,0,2.0,150,15,1.5,4.0,2.0,Gaming,8,9.0,2.5
+290,Penelope Davies,16,Female,Aethelgard,11th,8.5,6.0,75,4,0.5,6,5,6,1,2.5,110,15,1.5,4.5,0.2,Gaming,5,10.2,7.2
+291,Chloe Peterson,16,Female,Greenfield,10th,4.5,7.0,88,7,1.2,3,2,8,1,1.5,80,15,3.0,0.5,1.0,Social Media,8,6.0,2.5
+292,Scarlett Thorne,16,Female,Silverstream,11th,10.5,5.1,55,2,0.1,8,9,3,0,4.5,180,20,7.2,0.1,0.2,Social Media,4,15.0,9.5
+293,Isabelle Dubois,16,Female,Starfall,11th,3.5,7.2,92,7,1.5,3,2,8,0,0.5,45,10,0.3,0.1,0.1,Other,9,4.8,2.1
+294,Willow Thompson,16,Female,Sunhaven,11th,11.5,5.0,55,3,0.5,9,8,3,0,3.5,180,18,3.0,5.0,1.5,Other,2,14.0,9.5
+295,Eliza Sterling,16,Female,Sunhaven,10th,4.5,7.0,88,7,1.2,3,2,8,0,0.5,70,10,2.5,0.5,1.5,Social Media,8,6.0,2.2
+296,Alice Hawthorne,16,Female,Silverstream,11th,7.8,5.5,70,4,0.5,6,5,6,0,2.5,150,15,5.1,1.0,0.2,Social Media,5,9.5,7.2
+297,Eleanor Vance,16,Female,Starfall,11th,9.5,5.8,62,3,0.5,8,7,4,0,2.5,180,20,7.0,0.5,1.0,Social Media,3,11.0,9.2
+298,Leo Peterson,16,Male,Sunhaven,11th,7.5,5.9,72,4,0.5,6,5,6,0,2.1,120,15,1.2,5.5,0.8,Gaming,5,9.2,7.1
+299,Ethan Miller,16,Male,Ironridge,10th,7.5,5.5,78,5,1.2,6,5,6,0,2.5,150,15,1.5,2.0,1.0,Browsing,8,9.0,5.9
+300,Ethan Miller,16,Male,Silverstream,11th,10.5,5.0,55,3,0.2,9,8,4,0,3.5,180,15,2.1,7.5,0.9,Gaming,3,14.0,9.2
+301,Olivia Chen,16,Female,Ironridge,10th,7.5,5.0,92,3,0.5,7,6,8,0,2.5,150,15,1.5,0.5,5.5,Education,4,9.0,9.2
+302,Ethan Carter,16,Male,Sunhaven,11th,6.5,5.8,72,4,0.5,7,6,5,0,2.5,120,15,4.0,1.0,0.3,Social Media,5,8.0,6.1
+303,Anya Petrova,16,Female,Portsmith,11th,8.5,5.5,75,4,1.2,6,5,6,1,2.5,110,18,3.0,4.5,0.0,Gaming,5,10.2,7.1
+304,Kai Chen,16,Other,Sunhaven,10th,7.5,5.0,75,3,0.5,7,6,5,0,2.0,150,15,4.5,0.0,1.0,Social Media,5,9.0,6.5
+305,Liam Thompson,17,Male,Starfall,11th,10.5,5.5,55,3,0.5,8,9,4,0,3.2,180,15,2.1,6.5,0.0,Gaming,2,14.2,9.5
+306,Caleb Thompson,16,Male,Ironridge,11th,9.5,5.8,55,3,0.2,8,9,3,0,3.2,180,18,5.0,2.0,1.0,Browsing,4,11.0,9.2
+307,Ethan Vance,16,Male,Sunhaven,11th,7.5,5.8,78,4,0.5,6,5,6,0,2.1,150,15,3.0,2.0,1.0,Browsing,5,9.5,7.2
+308,Ella Thompson,16,Female,Ironridge,11th,10.5,5.0,55,4,0.5,8,9,3,1,3.5,180,20,2.0,7.5,1.0,Gaming,3,13.0,9.5
+309,Ethan Thompson,16,Male,Clearwater,11th,4.5,7.0,85,7,1.2,3,2,8,0,1.0,80,15,2.5,0.5,1.5,Social Media,8,6.5,2.1
+310,Ethan Adams,16,Male,Riverbend,11th,6.5,7.0,75,4,0.5,7,6,5,1,2.5,120,15,4.2,0.5,1.0,Social Media,5,8.0,7.2
+311,Willow Creek,17,Female,Ironridge,12th,11.5,5.2,55,3,0.5,9,8,4,0,3.5,180,20,2.5,7.0,2.0,Gaming,3,14.2,9.5
+312,Aurora Vance,17,Female,Clearwater,11th,8.5,5.5,75,4,1.2,6,5,6,0,2.5,150,15,3.0,4.0,1.5,Gaming,5,10.2,7.2
+313,Willow Evans,14,Female,Greenfield,9th,7.5,5.0,65,4,0.5,7,6,5,1,2.1,150,18,2.0,4.5,0.8,Gaming,5,9.0,7.2
+314,Ethan Carter,16,Male,Sunhaven,11th,10.5,5.8,72,3,0.5,8,7,4,0,3.2,180,15,8.2,0.5,0.8,Social Media,2,12.0,9.5
+315,Elara Vance,16,Female,Clearwater,11th,7.8,6.0,75,4,0.5,7,5,6,0,2.5,110,15,2.0,4.5,1.3,Gaming,5,9.2,7.1
+316,Willow Sterling,16,Female,Starfall,11th,9.5,5.0,65,3,0.2,9,8,4,0,3.5,180,18,7.5,0.5,1.2,Social Media,3,11.2,9.1
+317,Willow Bennett,16,Female,Greenfield,10th,9.5,5.1,72,3,0.2,8,7,4,0,2.5,180,18,7.5,0.5,0.1,Social Media,3,12.2,8.9
+318,Ethan Miller,16,Male,Greenfield,11th,4.5,7.0,88,7,1.2,3,2,8,0,1.5,80,15,2.0,0.5,2.0,Browsing,8,6.0,2.5
+319,Chloe Evans,16,Female,Clearwater,11th,7.5,5.0,70,3,0.5,6,5,6,1,2.0,120,18,1.5,4.5,0.5,Gaming,5,9.0,7.2
+320,Ethan Baker,16,Male,Northwood,11th,8.5,6.0,75,4,1.2,6,5,6,0,2.0,120,15,5.0,2.0,1.0,Social Media,5,10.0,7.5
+321,Elijah Carter,16,Male,Greenfield,10th,4.5,7.2,75,5,1.0,4,3,6,1,1.5,60,15,1.2,2.8,0.5,Gaming,8,6.0,3.1
+322,Ethan Thompson,16,Male,Silverstream,11th,9.2,7.1,78,4,1.2,6,5,7,0,2.5,150,15,0.5,0.2,7.0,Education,8,11.5,7.2
+323,Ethan Thompson,16,Male,Starfall,10th,7.5,5.5,72,4,0.5,7,6,5,0,2.5,150,18,2.1,4.8,0.2,Gaming,5,10.1,7.2
+324,Eliza Thompson,16,Female,Northwood,10th,8.5,5.8,75,5,0.5,6,5,6,0,2.2,120,15,2.1,4.8,0.5,Gaming,4,10.2,7.1
+325,Conner Baker,16,Male,Portsmouth,11th,7.5,5.5,72,3,0.5,8,7,4,0,3.2,180,15,1.5,0.5,5.5,Education,3,9.2,9.5
+326,Chloe Davis,16,Female,Northwood,11th,4.5,7.0,88,7,1.2,3,2,8,0,1.0,50,10,2.8,0.5,1.2,Social Media,8,6.0,2.5
+327,Ethan Thompson,16,Male,Greenfield,11th,7.5,5.8,72,4,0.5,6,5,5,0,1.5,120,10,3.0,2.5,1.0,Other,5,9.0,5.9
+328,Ethan Davis,16,Male,Greenfield,11th,8.5,5.0,75,4,0.5,8,7,5,0,3.5,180,15,2.0,3.0,3.5,Education,3,10.2,9.5
+329,Ethan Sterling,16,Male,Ironridge,11th,9.5,5.0,65,3,0.2,9,8,4,0,3.5,180,15,7.5,0.5,1.0,Social Media,2,11.0,9.2
+330,Caleb Walker,16,Male,Starfall,10th,10.5,5.5,75,3,0.5,9,8,4,0,3.5,180,18,6.2,1.1,0.2,Social Media,3,12.8,9.5
+331,Chloe Adams,16,Female,Clearwater,11th,6.5,7.0,88,5,1.2,3,2,8,1,2.0,110,15,1.0,4.0,1.5,Gaming,8,9.2,2.5
+332,Aurora Blackwood,16,Female,Starfall,11th,7.5,5.9,88,5,1.2,6,5,8,0,2.1,150,15,2.8,0.5,4.2,Education,8,9.0,6.2
+333,Ethan Clark,16,Male,Ironridge,10th,8.5,5.8,75,5,0.5,6,5,6,0,2.1,120,15,2.0,1.0,0.0,Browsing,5,10.5,7.2
+334,Ethan Cooper,16,Male,Starfall,10th,4.5,7.0,88,7,1.2,3,2,8,1,1.0,55,15,2.5,0.8,1.2,Social Media,8,5.5,2.5
+335,Ethan Carter,16,Male,Silverstream,11th,7.5,5.8,72,3,1.2,7,6,5,1,2.5,150,18,2.0,3.0,1.0,Browsing,4,9.0,5.6
+336,Chloe Adams,16,Female,Riverbend,11th,8.5,5.1,78,4,0.5,7,6,5,0,2.5,150,18,1.2,0.5,6.8,Education,5,10.2,8.9
+337,Evelina Rossi,16,Female,Greenfield,11th,9.5,5.0,65,3,0.5,8,7,5,0,3.0,150,20,1.2,0.5,7.8,Education,4,13.0,8.9
+338,Anya Petrova,16,Female,Riverbend,10th,6.3,7.1,78,5,1.2,6,5,6,0,2.5,110,15,3.5,2.0,0.8,Browsing,7,9.0,5.9
+339,Jasper Peterson,16,Male,Sunhaven,10th,8.5,5.5,78,4,0.5,6,5,6,0,2.5,120,15,4.8,2.1,0.8,Social Media,5,10.2,5.9
+340,Anya Sharma,16,Female,Clearwater,11th,7.5,5.5,78,4,0.5,6,5,6,1,2.1,110,10,4.5,0.0,1.2,Social Media,6,9.1,6.1
+341,Ethan Miller,16,Male,Clearwater,10th,7.5,5.8,72,4,0.5,6,6,5,1,2.5,120,15,5.5,0.8,0.7,Social Media,5,9.0,7.2
+342,Ethan Thompson,16,Male,Aethelgard,10th,10.5,5.0,65,3,0.2,8,7,4,0,3.5,180,18,8.0,1.0,0.5,Social Media,2,12.0,9.5
+343,Jasper Miller,17,Male,Ironridge,12th,10.5,5.5,65,3,0.2,8,9,4,0,3.5,180,15,2.1,6.5,1.9,Gaming,2,14.2,9.1
+344,Eleanor Davis,16,Female,Greenfield,11th,7.5,5.5,70,5,1.2,8,7,5,0,2.1,150,18,2.0,1.0,4.5,Education,6,9.0,5.5
+345,Clarissa Vance,14,Female,Aethelgard,9th,3.5,7.2,78,8,1.1,3,2,6,0,0.5,50,8,0.5,0.1,1.2,Other,9,5.0,2.1
+346,Ethan Mitchell,16,Male,Ironridge,10th,7.5,6.0,85,7,1.2,6,5,8,1,2.0,120,15,2.5,1.0,4.0,Education,8,10.0,6.5
+347,Ethan Miller,16,Male,Ironridge,10th,4.8,7.2,88,7,1.5,4,3,8,0,0.5,60,10,1.2,0.8,2.8,Education,8,6.5,2.5
+348,Alice Nightingale,16,Female,Sunhaven,11th,4.5,7.0,75,5,1.0,3,2,6,0,1.5,60,7,0.5,3.0,1.0,Gaming,5,6.0,2.5
+349,Isabelle Dubois,16,Female,Portsmouth,11th,9.5,5.8,65,3,0.5,8,7,4,1,3.5,185,18,7.2,0.1,0.2,Social Media,3,11.5,9.2
+350,Elena Petrova,16,Female,Aethelgard,10th,9.5,7.0,75,4,1.0,6,5,6,1,2.5,150,15,2.2,5.5,1.8,Gaming,5,12.0,7.2
+351,Phoenix Nightingale,16,Other,Aethelgard,11th,10.5,5.1,65,2,0.2,9,8,3,1,3.5,180,15,7.5,1.0,2.0,Social Media,3,13.2,9.5
+352,Caleb Thompson,16,Male,Starfall,10th,6.8,7.5,88,7,1.5,4,3,8,1,2.1,80,15,2.0,3.5,1.3,Gaming,8,9.0,3.2
+353,Willow Jackson,16,Female,Riverbend,11th,7.8,5.3,75,5,0.5,6,5,6,0,2.5,150,15,4.5,2.1,1.2,Social Media,6,10.5,6.1
+354,Elara Vance,14,Female,Sunhaven,9th,4.5,7.5,88,7,1.2,3,2,8,0,0.5,60,8,1.0,0.5,1.0,Other,8,6.0,2.5
+355,Ethan Miller,14,Male,Greenfield,9th,6.5,5.0,75,5,1.2,6,5,6,0,2.5,120,15,2.0,1.5,1.0,Browsing,6,8.0,6.5
+356,Lilith Thorne,17,Female,Ironridge,11th,10.5,5.0,55,2,0.5,9,8,3,0,3.5,180,15,7.5,1.0,0.0,Social Media,3,12.0,9.5
+357,Ethan Davies,16,Male,Northwood,10th,4.5,7.0,85,7,1.2,3,2,8,0,1.5,120,15,2.5,0.5,1.5,Social Media,8,6.0,2.1
+358,Caleb Thompson,16,Male,Greenfield,11th,4.5,6.1,88,5,1.2,3,2,8,1,0.9,75,10,1.1,2.8,0.3,Gaming,8,6.5,3.1
+359,Chloe Thompson,16,Female,Riverbend,11th,9.5,5.0,65,3,0.5,8,9,4,0,3.5,180,15,7.0,0.5,1.0,Social Media,3,10.5,9.2
+360,Elara Vance,16,Female,Starfall,11th,9.5,5.8,65,3,0.2,9,8,4,0,3.2,180,18,1.2,7.5,0.8,Gaming,3,11.5,9.1
+361,Olivia Chen,16,Female,Sunhaven,11th,9.5,5.0,72,3,0.2,7,8,4,0,3.5,180,18,4.5,0.0,1.0,Browsing,2,10.5,8.9
+362,Willow Creek,16,Female,Aethelgard,11th,10.5,5.8,65,3,0.5,8,9,4,0,3.5,180,20,4.2,3.1,1.3,Browsing,3,11.2,9.1
+363,Isabella Chen,16,Female,Clearwater,11th,8.5,5.9,75,4,0.5,7,6,5,1,2.5,150,18,3.2,4.5,0.3,Gaming,6,10.2,7.1
+364,Luna Hayes,16,Female,Greenfield,10th,7.5,5.0,72,5,0.5,7,6,5,0,2.5,150,20,3.0,2.0,2.5,Education,6,9.0,8.8
+365,Elara Vance,16,Female,Sunhaven,11th,7.5,5.8,75,4,1.2,7,6,5,0,2.5,150,15,5.5,0.8,0.2,Social Media,5,9.0,7.1
+366,Everly Sinclair,14,Female,Ironridge,9th,4.5,7.0,92,8,1.5,3,2,9,1,0.5,60,15,1.2,0.5,1.0,Browsing,8,6.0,2.1
+367,Claire Peterson,14,Female,Clearwater,9th,4.5,7.2,75,4,1.2,4,3,6,1,1.5,60,8,1.0,3.0,0.5,Gaming,5,6.0,2.5
+368,Isabelle Dubois,16,Female,Clearwater,11th,7.5,5.9,75,4,0.3,6,5,5,0,2.5,120,18,4.5,2.0,1.0,Social Media,5,9.0,7.2
+369,Leo Carter,16,Male,Starfall,10th,7.5,5.8,72,4,0.5,6,5,5,0,2.1,150,15,4.5,1.0,0.5,Social Media,5,10.2,7.1
+370,Luna Sterling,16,Female,Ironridge,11th,7.5,5.8,75,4,0.5,6,5,6,1,2.5,150,15,3.0,3.5,1.0,Gaming,5,10.2,7.1
+371,Chloe Davis,16,Female,Ironridge,11th,7.5,5.5,72,3,0.5,7,6,5,0,2.5,150,15,5.5,1.0,1.0,Social Media,4,9.0,7.2
+372,Ethan Miller,16,Male,Portsmith,11th,7.5,5.5,70,3,0.5,7,6,4,1,2.5,150,15,4.5,2.0,0.5,Social Media,5,9.0,6.5
+373,Alex Johnson,17,Other,Northwood,11th,6.5,5.0,75,4,0.5,8,7,5,1,2.5,150,15,1.2,0.5,4.8,Education,3,9.5,8.5
+374,Ethan Miller,16,Male,Northwood,10th,7.5,6.0,75,5,1.2,6,7,4,0,2.5,120,15,2.0,1.0,3.5,Education,5,9.0,5.5
+375,Aria Chen,16,Female,Ironridge,11th,7.5,6.0,85,5,0.5,6,5,6,1,2.1,110,15,3.0,0.5,4.0,Education,5,9.0,6.5
+376,Liam Foster,16,Male,Aethelgard,11th,7.5,5.5,65,3,0.5,7,6,5,0,3.0,150,10,1.2,4.5,1.0,Gaming,4,10.5,7.9
+377,Phoenix Ashworth,16,Other,Sunhaven,11th,7.5,5.5,68,3,0.2,7,6,5,1,2.5,150,18,4.0,3.1,0.4,Gaming,4,10.2,7.2
+378,Caleb Thompson,16,Male,Aethelgard,11th,7.5,5.5,78,5,0.5,7,6,5,1,2.5,120,15,4.5,1.0,1.2,Social Media,6,9.0,7.4
+379,Liam Thompson,16,Male,Starfall,10th,9.5,5.5,60,3,0.5,8,7,4,0,3.2,180,20,3.0,5.5,1.0,Gaming,3,11.0,9.2
+380,Leo Sterling,16,Male,Sunhaven,11th,9.5,5.0,65,3,0.2,8,9,4,0,3.5,180,20,2.0,3.0,1.0,Browsing,2,11.0,9.2
+381,Ethan Walker,16,Male,Starfall,10th,8.5,5.5,75,3,0.5,6,5,6,0,2.5,150,15,2.0,4.5,0.5,Gaming,5,10.2,7.1
+382,Ethan Miller,16,Male,Northwood,11th,7.5,5.8,72,5,0.5,6,5,6,1,2.5,150,15,4.5,0.5,1.0,Social Media,5,9.0,5.5
+383,Lily Peterson,16,Female,Starfall,11th,8.5,5.8,75,5,1.2,7,6,5,1,2.5,150,15,5.2,1.1,0.3,Social Media,6,10.2,7.1
+384,Lily Chen,16,Female,Greenfield,11th,7.5,5.8,88,5,1.2,6,5,8,0,2.5,120,15,5.0,1.0,0.5,Social Media,8,10.0,6.5
+385,Isabelle Chen,16,Female,Aethelgard,11th,4.5,7.0,88,7,1.2,3,2,8,1,0.5,75,10,0.8,0.0,3.7,Education,8,6.0,2.5
+386,Ava Sterling,16,Female,Clearwater,11th,8.5,5.0,75,4,0.5,7,5,6,1,2.5,150,15,2.0,5.5,1.0,Gaming,5,10.0,7.1
+387,Ethan Carter,16,Male,Greenfield,10th,3.5,7.0,88,8,1.2,3,2,8,1,0.5,55,10,2.8,0.2,0.5,Social Media,8,5.0,2.5
+388,Ethan Miller,16,Male,Clearwater,10th,7.5,5.8,75,5,1.2,6,5,6,1,2.1,120,15,2.0,2.5,1.0,Other,6,9.0,6.5
+389,Ephraim Vance,16,Male,Starfall,11th,5.5,7.0,88,5,1.0,4,3,8,0,1.5,110,8,0.2,0.5,4.8,Education,8,9.0,6.5
+390,Ethan Blackwood,16,Male,Ironridge,11th,7.5,5.8,72,4,1.2,7,6,5,1,2.5,150,18,5.2,1.0,1.3,Social Media,5,9.0,7.2
+391,Ethan Miller,16,Male,Sunhaven,11th,4.5,7.2,88,8,1.5,3,2,8,0,1.2,75,15,2.5,0.5,1.0,Social Media,9,6.0,2.8
+392,Chloe Evans,16,Female,Riverbend,11th,10.5,5.0,72,4,0.5,8,7,5,0,3.5,185,20,5.5,2.0,1.0,Browsing,3,12.0,9.2
+393,Isabelle Chen,16,Female,Silverstream,10th,7.8,5.5,75,3,0.5,8,7,5,1,2.5,150,15,1.2,4.5,0.8,Gaming,4,9.5,7.2
+394,Caleb Walker,16,Male,Ironridge,11th,7.3,5.8,74,4,0.5,6,5,6,0,2.5,120,15,4.8,0.5,0.5,Social Media,5,9.2,5.5
+395,Leo Anderson,17,Male,Sunhaven,11th,10.5,5.0,55,3,0.5,9,9,5,0,3.0,180,15,2.5,6.0,0.0,Gaming,3,13.5,9.5
+396,Ethan Miller,16,Male,Ironridge,10th,10.5,5.0,75,3,0.5,8,7,5,0,3.5,180,15,7.5,1.0,0.5,Social Media,4,13.0,9.2
+397,Ethan Brooks,16,Male,Clearwater,10th,7.5,5.0,72,3,0.5,7,6,5,1,2.5,120,15,1.0,5.5,1.0,Gaming,4,9.0,5.8
+398,Ethan Miller,16,Male,Aethelgard,11th,4.5,7.0,85,7,1.2,4,3,8,0,1.5,120,10,2.5,1.0,1.0,Social Media,8,6.0,2.5
+399,Elara Vance,16,Female,Sunhaven,11th,4.5,7.0,85,8,1.5,3,2,9,0,1.1,45,15,1.2,0.5,0.8,Other,9,6.5,3.2
+400,Isabella Thompson,16,Female,Riverbend,11th,9.5,5.0,65,4,0.5,8,9,5,0,3.2,180,20,7.5,0.8,0.7,Social Media,3,10.2,9.1
+401,Willow Jenkins,16,Female,Ironridge,10th,9.5,5.2,70,3,0.2,8,7,4,0,3.5,180,15,1.5,6.0,2.0,Gaming,3,11.2,9.2
+402,Anya Sharma,14,Female,Riverbend,9th,7.5,5.8,75,4,0.5,6,5,6,0,2.5,120,15,5.0,1.0,1.0,Social Media,5,9.0,6.2
+403,Leo Henderson,16,Male,Silverstream,11th,7.5,5.5,72,3,0.5,6,5,4,1,2.2,110,15,0.5,5.0,1.0,Gaming,5,8.2,7.1
+404,Chloe Bennett,16,Female,Greenfield,11th,7.5,5.8,72,5,0.5,6,5,6,1,2.5,150,15,2.5,4.0,0.8,Gaming,5,9.2,7.3
+405,Willow Evans,16,Female,Clearwater,11th,8.5,7.0,89,8,1.2,3,2,8,1,2.5,150,15,0.5,6.0,2.0,Gaming,9,10.0,2.1
+406,Aurora Vance,16,Female,Starfall,11th,4.5,7.2,88,7,1.2,3,2,8,1,1.5,70,10,1.8,0.5,2.2,Browsing,8,6.0,2.5
+407,Jasper Sterling,16,Male,Northwood,11th,10.5,5.5,65,3,0.5,8,9,3,0,3.5,180,20,1.5,7.5,1.0,Gaming,4,12.0,9.5
+408,Maya Chen,16,Female,Greenfield,11th,9.8,5.5,65,3,0.2,8,7,4,0,2.5,180,15,2.0,6.5,1.3,Gaming,3,11.0,8.9
+409,Olivia Chen,16,Female,Sunhaven,11th,7.5,5.0,78,5,0.5,6,5,6,0,2.5,120,15,4.2,1.0,0.3,Social Media,5,9.0,7.1
+410,Aurora Vance,16,Female,Silverstream,11th,8.5,7.2,78,5,1.2,6,5,7,0,2.5,150,18,3.0,2.0,3.5,Education,8,9.0,5.5
+411,Ethan Chen,16,Male,Clearwater,10th,7.5,6.0,78,5,1.2,6,5,6,1,2.5,120,15,2.1,1.5,3.9,Education,7,9.2,6.5
+412,Olivia Peterson,16,Female,Sunhaven,10th,7.8,5.5,75,4,1.2,6,5,6,0,2.5,120,15,4.5,2.1,1.0,Browsing,6,10.5,7.1
+413,Elara Vance,16,Female,Aethelgard,11th,7.5,5.8,65,4,1.2,7,6,5,1,2.5,120,15,1.2,4.5,1.0,Gaming,5,9.2,7.1
+414,Ethan Thompson,16,Male,Silverstream,11th,4.5,6.0,75,5,1.2,6,5,6,0,2.0,120,15,1.1,0.5,0.2,Browsing,7,6.5,5.5
+415,Liam Miller,16,Male,Sunhaven,10th,8.5,7.0,75,4,0.5,7,6,4,0,2.5,150,15,2.1,4.0,1.2,Gaming,5,10.2,7.5
+416,Isabella Sterling,16,Female,Clearwater,11th,7.5,5.8,72,4,0.5,7,6,5,0,2.5,150,15,4.5,2.0,1.0,Social Media,5,9.0,7.1
+417,Ethan Murphy,16,Male,Portsmith,11th,7.5,5.5,78,4,1.2,6,5,6,1,2.5,150,15,4.0,2.0,1.0,Browsing,5,9.0,7.1
+418,Eleanor Vance,16,Female,Silverstream,11th,6.5,7.2,85,7,1.2,4,3,8,0,2.5,150,18,4.5,0.5,1.0,Social Media,8,9.0,2.5
+419,Ethan Miller,16,Male,Clearwater,10th,7.5,5.8,75,4,0.5,7,6,5,0,2.1,150,15,4.8,1.2,0.5,Social Media,5,10.2,6.3
+420,Ethan Miller,16,Male,Clearwater,11th,7.5,5.0,78,4,0.5,6,5,5,0,2.5,150,18,4.5,1.0,0.5,Social Media,6,9.0,7.2
+421,Ethan Miller,17,Male,Silverstream,11th,10.5,5.0,65,3,0.3,8,9,4,0,3.5,180,15,7.5,1.0,0.0,Social Media,2,14.0,9.9
+422,Aurora Vance,16,Female,Starfall,11th,7.3,5.8,75,5,0.5,6,5,6,0,2.2,120,15,4.5,1.0,1.8,Social Media,5,9.0,7.2
+423,Clara Davies,16,Female,Sunhaven,11th,7.5,7.0,92,8,1.2,3,2,9,1,2.5,150,18,2.0,4.5,1.0,Gaming,8,10.0,3.5
+424,Anya Sharma,16,Female,Greenfield,11th,10.5,5.1,70,4,0.2,9,8,5,0,3.5,180,18,8.1,0.5,1.0,Social Media,4,13.2,9.5
+425,Chloe Davies,16,Female,Riverbend,10th,6.5,7.2,75,5,0.5,6,5,6,1,2.1,110,15,1.0,0.5,5.0,Education,6,8.5,5.8
+426,Olivia Thompson,16,Female,Sunhaven,11th,4.5,7.2,85,7,0.5,4,3,8,0,1.2,60,10,1.1,2.5,0.9,Gaming,8,6.0,2.1
+427,Olivia Bennett,16,Female,Sunhaven,11th,6.5,7.0,75,5,1.2,6,5,8,0,2.5,120,18,4.0,1.0,1.5,Browsing,6,8.5,6.2
+428,Clara Hayes,16,Female,Riverbend,11th,4.5,7.2,85,7,1.2,4,3,8,1,1.5,80,10,2.5,0.5,1.0,Social Media,8,6.0,3.2
+429,Elara Vance,16,Female,Ironridge,11th,7.5,5.0,72,3,0.5,6,5,8,1,2.5,150,15,1.2,5.8,0.5,Gaming,5,9.5,7.2
+430,Eleanor Vance,16,Female,Northwood,11th,7.8,6.2,89,5,0.5,4,3,8,1,2.1,110,15,3.5,2.0,2.3,Education,6,9.5,7.1
+431,Liam Mitchell,16,Male,Starfall,11th,7.5,5.8,78,5,1.2,6,3,6,0,2.5,110,15,1.0,2.0,4.5,Education,6,9.2,5.5
+432,Caleb Sterling,17,Male,Ironridge,11th,10.5,5.2,75,3,0.5,8,7,4,0,3.5,180,15,1.5,7.0,2.0,Gaming,3,12.5,9.5
+433,Alice Sterling,16,Female,Starfall,11th,10.5,5.5,92,4,0.5,8,7,5,0,3.5,180,15,4.0,2.0,4.5,Education,3,14.0,9.5
+434,Lily Thompson,16,Female,Starfall,11th,10.5,5.0,70,3,0.2,9,8,4,0,3.5,180,15,8.5,0.0,2.0,Social Media,2,14.0,9.2
+435,Olivia Chen,14,Female,Greenfield,9th,4.5,7.0,78,5,1.2,3,2,6,0,0.5,45,8,1.1,2.0,0.4,Gaming,8,6.0,2.5
+436,Ethan Baker,16,Male,Aethelgard,11th,9.5,7.0,78,5,1.0,6,5,6,0,2.5,120,18,2.0,5.5,2.0,Gaming,5,12.0,7.5
+437,Liam Thompson,16,Male,Starfall,11th,8.5,5.5,72,4,1.2,6,5,6,0,2.5,120,15,5.2,1.0,0.3,Social Media,5,10.2,7.1
+438,Ava Sterling,16,Female,Ironridge,11th,8.5,7.0,78,5,0.5,6,5,6,0,2.5,120,15,4.2,2.0,0.3,Social Media,6,10.5,6.5
+439,Alex Thorne,16,Other,Greenfield,11th,8.5,5.0,75,4,0.5,6,5,6,1,2.0,120,15,2.0,1.0,5.0,Education,5,10.0,7.2
+440,Ava Thorne,16,Female,Aethelgard,11th,7.5,5.8,75,5,0.5,6,5,6,1,2.5,120,15,5.2,0.8,0.5,Social Media,6,9.2,5.8
+441,Caleb Thorne,16,Male,Starfall,11th,8.5,5.5,75,4,1.2,6,5,7,0,2.5,120,15,5.5,2.0,0.8,Social Media,5,10.0,7.2
+442,Ethan Miller,16,Male,Clearwater,11th,9.5,5.0,45,3,0.3,9,8,3,0,3.5,180,15,7.5,0.5,0.0,Social Media,2,11.0,9.2
+443,Caleb Thompson,16,Male,Greenfield,10th,4.5,7.0,78,5,1.2,3,2,6,1,1.0,80,15,2.5,0.5,1.0,Social Media,8,6.0,2.8
+444,Leo Thompson,16,Male,Sunhaven,10th,7.5,6.0,75,4,0.5,6,5,5,1,2.0,150,15,1.2,4.5,1.0,Gaming,5,9.0,7.2
+445,Ethan Miller,16,Male,Riverbend,10th,10.5,5.5,72,3,0.5,8,7,4,0,3.5,180,20,7.5,1.1,0.9,Social Media,3,12.5,9.2
+446,Caleb Thompson,17,Male,Ironridge,11th,10.5,5.5,72,3,0.5,8,7,4,0,3.0,180,15,2.1,7.5,0.9,Gaming,3,13.5,8.9
+447,Luna Sterling,16,Female,Greenfield,11th,9.5,5.0,55,3,0.5,8,9,3,0,3.5,180,15,1.5,6.0,2.0,Gaming,4,10.2,9.1
+448,Ethan Miller,17,Male,Sunhaven,11th,10.5,5.5,55,4,0.5,8,9,4,0,4.5,180,20,8.5,1.0,0.0,Social Media,3,13.0,9.5
+449,Maya Chen,16,Female,Starfall,11th,7.2,5.9,78,5,1.2,6,5,6,0,2.1,120,15,4.8,0.5,0.3,Social Media,6,9.5,5.5
+450,Chloe Adams,16,Female,Riverbend,11th,7.5,5.0,75,4,0.5,6,5,6,0,2.5,150,15,1.2,5.0,1.3,Gaming,5,9.3,7.1
+451,Ethan Carter,16,Male,Aethelgard,11th,7.5,5.8,72,5,0.5,6,5,6,0,2.1,120,15,4.5,1.0,0.2,Social Media,5,9.0,6.5
+452,Ethan Miller,16,Male,Riverbend,11th,4.5,7.0,88,7,1.2,3,2,8,0,0.5,80,10,1.5,2.5,0.5,Gaming,6,6.0,3.2
+453,Ethan Miller,16,Male,Northwood,10th,7.2,5.5,75,5,1.1,7,6,5,1,2.5,120,15,4.5,1.0,0.3,Browsing,6,9.0,7.4
+454,Ethan Miller,16,Male,Starfall,11th,4.5,7.2,88,8,1.2,3,2,8,0,0.5,80,15,2.8,0.5,1.2,Social Media,9,6.0,2.1
+455,Elara Vance,16,Female,Ironridge,11th,6.5,7.2,78,5,1.2,3,2,6,1,1.5,60,8,1.5,3.0,1.0,Gaming,8,9.5,3.5
+456,Isabella Chen,16,Female,Greenfield,11th,3.8,7.2,88,8,1.2,3,2,8,0,0.5,60,10,3.0,0.2,0.0,Social Media,9,5.5,2.9
+457,Chloe Davis,16,Female,Greenfield,11th,7.5,5.8,78,4,0.5,6,5,6,0,2.5,120,15,5.2,0.8,1.0,Social Media,5,10.2,7.2
+458,Ethan Davies,16,Male,Greenfield,11th,8.5,6.0,75,5,1.2,6,5,6,0,2.5,120,15,6.0,1.0,0.9,Social Media,6,10.0,7.1
+459,Anya Petrova,16,Female,Riverbend,10th,7.5,5.0,75,4,0.5,6,5,6,1,2.2,150,15,2.1,4.0,1.0,Gaming,5,8.2,7.2
+460,Alice Thompson,16,Female,Greenfield,11th,7.5,5.5,78,5,0.5,7,6,6,0,2.5,150,18,5.0,1.0,0.5,Social Media,5,9.0,6.5
+461,Ethan Miller,16,Male,Greenfield,10th,6.5,7.2,88,7,1.2,3,2,8,1,1.5,80,15,4.0,1.0,1.0,Social Media,8,8.0,2.5
+462,Leo Carter,16,Male,Ironridge,11th,7.5,5.0,75,4,1.2,6,5,6,1,2.5,120,15,5.5,0.8,1.2,Social Media,5,9.0,7.2
+463,Ethan Grant,16,Male,Ironridge,11th,8.5,5.9,72,4,0.5,6,5,6,0,2.5,150,18,2.0,4.5,1.0,Gaming,5,10.2,6.3
+464,Ethan Miller,16,Male,Greenfield,10th,6.5,5.5,75,4,0.5,6,5,6,0,2.0,120,18,2.5,3.1,0.9,Gaming,5,8.0,6.2
+465,Aurora Bennett,16,Female,Greenfield,11th,7.5,5.8,76,4,0.5,6,5,6,0,2.8,150,18,2.0,4.1,1.4,Gaming,5,9.5,7.2
+466,Leo Vance,16,Male,Northwood,11th,6.5,7.1,88,7,1.2,3,2,8,1,2.0,80,15,2.5,3.0,1.0,Gaming,8,9.0,3.2
+467,Ethan Carter,16,Male,Riverbend,11th,4.5,7.2,85,5,1.2,3,2,8,0,0.5,55,8,1.5,0.5,2.0,Browsing,7,6.0,1.8
+468,Ethan Miller,14,Male,Starfall,9th,4.5,7.0,70,4,1.2,4,3,5,0,0.5,40,8,0.5,3.0,1.0,Gaming,6,6.0,3.2
+469,Aurora Hayes,16,Female,Greenfield,11th,7.8,5.5,75,4,1.2,6,5,6,0,2.5,150,15,2.1,4.5,1.2,Gaming,5,9.5,7.1
+470,Elara Vance,16,Female,Clearwater,11th,10.5,5.0,45,2,0.2,9,10,3,0,3.5,180,20,1.0,7.5,2.0,Gaming,2,14.0,9.5
+471,Leo Carter,16,Male,Starfall,11th,6.5,7.0,75,5,1.0,7,6,5,0,2.5,120,15,0.5,0.3,5.7,Education,6,8.0,5.5
+472,Ethan Walker,16,Male,Riverbend,11th,7.5,5.8,75,4,0.5,6,5,5,1,2.5,150,15,4.1,1.2,0.9,Browsing,5,10.2,6.1
+473,Ethan Miller,16,Male,Ironridge,11th,7.5,5.0,78,4,1.2,6,5,5,1,2.5,80,15,1.5,2.0,4.0,Education,6,10.2,5.1
+474,Jasper Thorne,16,Male,Aethelgard,11th,9.8,5.2,55,3,0.2,9,8,3,0,3.5,180,20,2.1,6.5,1.2,Gaming,4,13.5,9.1
+475,Ethan Walker,16,Male,Sunhaven,11th,7.5,5.8,75,4,0.5,7,6,5,1,2.5,150,15,4.8,1.2,0.5,Social Media,5,9.2,7.1
+476,Ethan Miller,16,Male,Greenfield,10th,8.5,5.0,65,3,0.5,8,7,4,1,2.5,160,18,1.5,6.0,0.2,Gaming,3,11.0,9.2
+477,Eleanor Vance,16,Female,Silverstream,11th,6.5,7.0,78,5,0.5,6,5,6,0,2.0,110,15,1.2,4.0,0.8,Gaming,6,9.5,7.2
+478,Ethan Chen,14,Male,Riverbend,9th,6.5,7.0,75,5,1.0,6,5,6,0,2.5,120,15,2.0,1.0,3.5,Education,8,8.0,5.5
+479,Ethan Brooks,16,Male,Silverstream,10th,7.2,6.0,75,7,0.5,7,6,5,1,2.5,150,15,2.0,0.5,1.0,Browsing,6,9.5,5.5
+480,Willow Nightingale,17,Female,Starfall,11th,10.5,5.8,62,3,0.2,8,7,4,0,3.5,180,20,1.5,7.0,2.0,Gaming,2,13.5,9.5
+481,Ava Thompson,16,Female,Sunhaven,11th,7.5,5.8,75,5,1.2,6,5,8,1,2.5,120,15,3.5,2.0,1.0,Browsing,6,9.2,7.2
+482,Aria Chen,16,Female,Northwood,11th,9.5,5.0,75,3,0.5,8,7,4,0,2.5,180,18,2.0,6.8,0.7,Gaming,4,10.5,8.9
+483,Ethan Miller,16,Male,Greenfield,10th,6.7,5.9,75,5,1.2,6,5,6,0,2.1,120,15,2.5,1.1,1.0,Browsing,6,8.5,5.5
+484,Alex Kim,16,Other,Ironridge,10th,8.5,5.5,75,3,0.5,7,6,5,1,2.1,150,15,2.0,4.5,0.5,Gaming,5,10.2,7.2
+485,Alex Chen,17,Other,Starfall,11th,10.5,5.0,55,3,0.2,8,9,4,0,3.5,180,15,2.0,7.5,1.0,Gaming,3,14.0,9.2
+486,Chloe Baker,16,Female,Sunhaven,10th,6.5,7.0,85,7,1.2,3,2,8,1,1.5,75,15,4.2,0.5,1.0,Social Media,8,8.0,3.1
+487,Willow Hayes,16,Female,Riverbend,11th,8.5,5.5,78,5,1.2,6,5,8,0,2.1,120,15,2.5,1.0,0.0,Other,6,10.2,5.9
+488,Leo Thompson,16,Male,Sunhaven,11th,4.5,7.0,78,5,1.2,3,2,6,1,1.5,80,15,2.5,0.5,1.0,Social Media,8,6.0,2.5
+489,Isabella Bennett,16,Female,Clearwater,11th,10.5,5.2,55,2,0.2,10,9,3,0,4.5,180,20,8.5,0.5,0.2,Social Media,3,14.0,9.5
+490,Elara Vance,16,Female,Sunhaven,10th,7.5,6.0,78,5,0.5,7,6,5,1,2.5,150,15,2.2,1.0,4.3,Education,6,9.0,6.5
+491,Ethan Carter,16,Male,Clearwater,10th,4.5,7.0,85,7,1.2,3,2,8,1,1.0,60,10,0.5,0.3,3.7,Education,8,6.0,3.2
+492,Elara Vance,16,Female,Aethelgard,11th,7.5,5.8,75,4,1.2,6,7,5,1,2.1,150,15,2.5,0.5,4.5,Education,5,9.2,7.1
+493,Olivia Thompson,16,Female,Starfall,11th,8.5,7.0,75,4,1.2,6,5,6,0,2.5,120,15,5.0,2.0,1.0,Social Media,5,10.0,7.1
+494,Ethan Thompson,16,Male,Clearwater,10th,7.7,5.5,75,4,0.5,6,5,6,1,2.5,150,15,4.5,2.0,1.2,Social Media,5,9.0,7.2
+495,Ethan Clark,16,Male,Riverbend,11th,4.5,7.2,85,7,1.2,3,2,8,0,0.5,60,8,1.5,0.5,2.5,Browsing,8,6.8,2.3
+496,Ethan Carter,16,Male,Sunhaven,11th,6.5,6.0,78,5,1.2,6,5,7,0,2.5,120,15,2.0,1.0,3.0,Education,6,8.0,5.5
+497,Aurora Vance,16,Female,Aethelgard,11th,7.8,5.1,75,4,0.5,6,5,6,0,2.5,180,18,2.1,4.5,0.9,Gaming,6,9.5,7.2
+498,Ethan Carter,14,Male,Starfall,9th,4.5,7.0,72,8,1.2,3,2,6,0,1.5,120,15,2.5,0.5,1.0,Social Media,9,6.0,2.1
+499,Alex Sterling,16,Other,Starfall,11th,8.5,5.5,75,4,1.2,7,6,5,0,2.1,110,15,6.2,0.0,1.3,Browsing,5,9.2,5.5
+500,Ethan Miller,16,Male,Sunhaven,11th,10.5,5.5,72,4,0.5,8,7,4,0,3.5,180,18,7.8,0.2,0.0,Social Media,3,12.5,9.2
+501,Ethan Hayes,16,Male,Starfall,11th,4.1,7.2,85,5,1.5,3,2,8,0,0.9,65,8,0.5,0.8,2.8,Education,7,5.5,2.5
+502,Arthur Finch,16,Male,Greenfield,10th,7.5,5.5,72,5,0.5,6,5,6,0,2.0,150,15,1.0,5.0,0.5,Gaming,5,9.0,6.5
+503,Liam Thompson,16,Male,Sunhaven,11th,7.5,5.5,72,4,1.2,6,5,6,1,2.5,150,15,4.2,1.8,0.5,Social Media,5,9.0,6.1
+504,Ethan Williams,16,Male,Greenfield,11th,4.5,7.2,88,7,1.5,3,2,8,1,1.2,55,15,1.1,0.5,2.9,Browsing,8,6.0,2.1
+505,Ethan Miller,16,Male,Northwood,11th,7.5,5.8,72,4,0.5,7,6,5,0,2.3,150,15,0.5,5.5,1.5,Gaming,6,10.2,7.1
+506,Isabella Garcia,16,Female,Riverbend,11th,7.5,5.8,70,2,0.5,7,5,6,1,2.5,150,15,4.5,1.0,0.8,Social Media,4,9.0,7.2
+507,Ethan Carter,16,Male,Silverstream,11th,8.5,5.8,75,5,1.2,6,5,6,1,2.5,120,15,4.5,2.0,0.5,Social Media,5,10.5,7.1
+508,Evelyn Hayes,16,Female,Ironridge,11th,4.5,7.0,75,5,0.5,4,3,6,1,0.5,60,8,1.0,2.5,1.0,Gaming,6,5.5,2.1
+509,Daniel Thompson,16,Male,Ironridge,11th,7.5,5.5,72,4,1.2,7,6,5,0,2.5,120,15,4.0,2.0,1.5,Browsing,5,10.0,7.2
+510,Brandon Miller,16,Male,Ironridge,11th,9.5,5.1,55,3,0.2,9,8,3,0,3.5,180,18,7.0,1.5,1.0,Social Media,2,11.0,9.2
+511,Luna Vance,16,Female,Clearwater,11th,7.5,6.0,78,5,0.5,7,6,5,1,2.1,150,15,5.2,0.8,1.0,Browsing,6,9.2,5.1
+512,Leo Thompson,16,Male,Greenfield,11th,9.5,5.0,65,3,0.2,8,7,4,0,3.5,180,18,8.2,0.5,0.8,Social Media,3,11.0,9.2
+513,Jasper Lee,16,Male,Northwood,11th,8.5,7.0,88,7,1.0,4,3,8,1,2.5,150,18,4.0,2.0,2.5,Education,8,10.5,7.2
+514,Caleb Foster,16,Male,Riverbend,11th,9.5,5.2,62,3,0.2,8,7,3,0,3.5,180,18,6.5,0.5,1.0,Social Media,2,12.0,9.1
+515,Ethan Hayes,16,Male,Silverstream,11th,8.5,5.5,75,5,1.2,6,5,6,0,2.5,120,15,4.5,2.0,1.0,Social Media,6,10.2,5.5
+516,Chloe Davis,16,Female,Sunhaven,11th,6.5,7.2,88,5,1.2,3,2,8,1,1.5,80,10,2.0,3.5,1.0,Gaming,8,8.0,3.5
+517,Jasper Coleman,16,Male,Silverstream,11th,8.5,6.0,75,4,0.5,6,5,6,0,2.5,150,18,1.2,5.5,1.0,Gaming,5,10.2,7.2
+518,Kai Nakamura,16,Other,Sunhaven,11th,10.5,5.5,75,4,0.5,8,7,5,0,3.5,180,15,1.0,1.0,7.5,Education,3,12.0,9.2
+519,Alex Chen,16,Other,Starfall,11th,7.5,5.0,72,4,1.2,6,5,5,0,2.5,150,18,4.5,2.0,0.8,Social Media,5,9.2,7.1
+520,Eleanor Vance,14,Female,Starfall,9th,6.5,7.0,78,5,1.2,6,5,6,1,2.0,85,10,1.1,0.5,4.9,Education,6,8.5,5.5
+521,Alice Thompson,16,Female,Greenfield,10th,7.5,5.0,75,4,0.5,6,5,6,1,2.0,120,15,2.0,4.5,1.0,Gaming,5,10.0,7.2
+522,Leo Thompson,16,Male,Riverbend,10th,4.5,7.0,75,7,1.2,4,3,6,0,1.0,80,10,2.5,0.5,1.0,Social Media,8,6.0,2.1
+523,Luna Vance,16,Female,Ironridge,11th,10.5,5.0,65,3,0.5,9,8,4,0,3.5,180,20,4.2,5.8,0.5,Gaming,3,13.0,9.5
+524,Elara Vance,16,Female,Riverbend,11th,10.5,5.8,75,3,0.5,8,9,4,1,3.5,180,18,8.5,0.5,0.2,Social Media,4,14.2,9.2
+525,Lily Peterson,16,Female,Sunhaven,11th,6.8,7.5,85,7,1.2,4,3,8,1,1.5,80,15,1.5,3.8,1.0,Gaming,8,9.2,3.2
+526,Caleb Thompson,16,Male,Sunhaven,11th,7.5,5.8,72,5,0.5,7,6,5,1,2.5,150,18,4.5,1.0,0.5,Social Media,4,9.0,7.2
+527,Evelyn Hayes,16,Female,Clearwater,11th,6.5,7.0,78,5,1.0,6,5,7,0,2.2,120,15,4.0,1.0,0.5,Social Media,6,8.5,5.5
+528,Ava Thompson,16,Female,Riverbend,11th,4.5,7.2,88,7,1.2,3,3,8,1,1.1,75,10,3.2,0.8,0.5,Social Media,8,6.0,2.5
+529,Caleb Peterson,17,Male,Clearwater,11th,9.5,5.5,75,3,0.5,8,7,4,0,3.0,180,15,2.0,3.0,4.5,Education,5,10.0,9.2
+530,Leo Thompson,16,Male,Greenfield,11th,9.8,5.5,75,3,0.5,8,7,4,0,3.5,180,18,2.0,1.5,6.3,Education,3,11.5,9.5
+531,Chloe Davis,16,Female,Greenfield,11th,7.5,5.8,88,5,0.5,6,5,8,0,2.2,150,15,1.2,0.5,5.8,Education,6,9.0,5.1
+532,Chloe Adams,16,Female,Riverbend,10th,7.5,6.0,85,5,1.0,6,3,6,1,1.5,110,15,2.0,0.5,5.0,Education,8,10.5,6.2
+533,Ethan Baker,16,Male,Aethelgard,11th,9.5,5.0,72,4,0.5,7,6,5,0,2.5,150,18,3.0,4.5,1.0,Gaming,5,11.0,6.9
+534,Leo Campbell,16,Male,Aethelgard,10th,7.5,5.5,75,5,1.2,6,5,6,0,2.5,150,10,5.2,1.8,0.5,Social Media,8,9.0,7.2
+535,Elias Vance,16,Male,Portsmith,10th,7.5,5.8,72,4,0.5,6,5,7,0,2.2,150,18,5.5,0.7,0.3,Social Media,5,9.0,6.5
+536,Elara Vance,16,Female,Clearwater,10th,4.5,7.0,88,7,1.2,3,2,8,0,0.9,60,8,1.8,0.5,0.7,Browsing,8,5.5,2.1
+537,Ethan Miller,17,Male,Ironridge,11th,9.5,5.2,65,3,0.2,8,7,4,0,2.5,180,18,5.1,2.0,0.0,Browsing,3,11.2,8.9
+538,Elara Vance,16,Female,Starfall,11th,6.0,7.0,92,7,1.5,3,2,8,1,2.0,75,15,0.5,4.0,1.0,Gaming,8,9.0,2.5
+539,Ethan Carter,17,Male,Clearwater,11th,9.5,5.0,55,2,0.5,8,7,3,0,3.5,180,18,5.0,2.0,0.0,Browsing,2,14.0,9.2
+540,Ethan Carter,16,Male,Clearwater,10th,4.5,7.0,75,8,1.2,4,3,6,1,0.5,80,10,1.5,0.8,0.3,Browsing,7,6.0,2.3
+541,Ethan Miller,16,Male,Starfall,10th,4.5,7.0,88,7,1.2,3,2,8,0,0.5,60,15,0.8,2.5,0.2,Gaming,8,5.5,2.5
+542,Isabelle Dubois,16,Female,Silverstream,11th,7.5,5.8,75,5,0.5,6,5,6,0,2.5,150,18,4.0,1.2,0.5,Other,5,9.2,6.1
+543,Ethan Chen,16,Male,Greenfield,10th,7.8,5.5,72,4,0.5,6,5,6,0,2.5,150,15,5.5,1.2,1.1,Social Media,5,9.2,7.1
+544,Olivia Davies,16,Female,Sunhaven,11th,7.5,5.8,75,4,0.5,7,6,5,1,2.5,150,18,4.5,1.0,0.5,Social Media,5,9.5,7.2
+545,Ava Miller,16,Female,Greenfield,11th,7.5,5.0,78,5,1.2,7,6,5,0,2.5,150,18,4.5,2.0,1.0,Social Media,6,9.2,7.2
+546,Caleb Anderson,16,Male,Ironridge,10th,4.5,7.0,78,5,1.0,3,3,6,0,0.7,65,9,1.8,0.7,1.0,Social Media,8,5.5,2.1
+547,Ethan Mitchell,16,Male,Aethelgard,11th,7.5,5.8,75,4,1.2,8,7,3,0,2.5,150,18,5.5,1.0,1.0,Social Media,5,9.0,7.2
+548,Lily Peterson,16,Female,Northwood,11th,7.5,5.8,75,5,1.2,6,5,6,1,2.5,120,15,4.0,0.5,1.2,Browsing,6,9.2,7.1
+549,Alex Johnson,14,Other,Sunhaven,9th,8.5,7.0,75,4,1.0,6,5,5,0,2.5,120,15,5.0,2.0,1.5,Browsing,6,9.0,5.1
+550,Isabelle Dubois,16,Female,Portsmith,11th,9.5,5.5,72,3,0.5,8,7,5,0,2.5,150,18,6.5,0.0,0.5,Social Media,4,11.0,9.2
+551,Anya Sharma,16,Female,Ironridge,11th,7.5,5.8,75,5,1.2,6,5,7,0,2.5,120,15,4.5,1.0,2.0,Social Media,6,10.2,6.1
+552,Willow Chen,16,Female,Clearwater,11th,4.5,7.0,88,7,1.2,3,2,8,0,1.0,50,15,3.0,0.5,1.0,Social Media,8,6.0,3.0
+553,Olivia Brooks,16,Female,Greenfield,11th,3.5,7.0,88,7,1.2,3,2,8,0,0.5,75,10,2.8,0.0,0.2,Social Media,8,5.5,2.5
+554,Aurora Brooks,16,Female,Starfall,11th,6.5,7.0,88,7,1.2,3,2,6,1,2.0,80,15,1.0,4.5,0.5,Gaming,8,8.0,3.2
+555,Ethan Walker,16,Male,Riverbend,11th,7.5,5.2,72,5,0.5,6,5,5,0,2.8,150,15,4.5,1.2,0.8,Social Media,6,9.2,7.1
+556,Ethan Chen,16,Male,Clearwater,10th,4.5,7.2,85,7,1.1,3,2,8,1,0.5,60,10,0.8,0.3,3.4,Education,8,6.0,2.5
+557,Eleanor Vance,16,Female,Ironridge,11th,7.5,5.8,75,4,0.5,6,5,6,1,2.5,150,15,4.2,2.0,0.5,Social Media,6,9.5,6.2
+558,Olivia Chen,14,Female,Sunhaven,9th,4.5,7.0,85,5,1.2,3,2,8,1,1.5,80,10,2.8,0.5,0.8,Social Media,8,6.0,2.5
+559,Leo Thompson,16,Male,Greenfield,10th,10.5,5.2,65,3,0.2,8,9,4,1,3.5,180,15,1.0,8.5,1.0,Gaming,2,14.2,9.5
+560,Arthur Nightingale,17,Male,Greenfield,11th,10.5,5.2,62,3,0.5,9,8,4,0,3.5,180,18,1.2,0.5,1.3,Browsing,3,14.2,9.5
+561,Luna Dubois,16,Female,Clearwater,11th,7.5,5.9,75,5,1.2,6,5,6,0,2.5,150,18,5.5,0.5,1.0,Social Media,6,9.2,7.2
+562,Luna Vance,16,Female,Greenfield,11th,11.5,5.0,55,2,0.5,10,9,3,0,3.5,180,20,8.5,1.0,2.0,Social Media,2,14.0,9.5
+563,Anya Petrova,16,Female,Riverbend,11th,9.5,5.2,65,3,0.3,8,7,4,0,3.5,180,18,7.2,0.5,0.8,Social Media,2,10.5,8.9
+564,Lily Chen,16,Female,Starfall,11th,7.5,7.0,88,7,1.5,3,2,8,1,2.5,75,15,4.2,0.5,0.8,Social Media,8,9.0,3.2
+565,Luna Vance,16,Female,Starfall,10th,9.5,5.0,65,3,0.2,8,7,5,0,2.5,180,18,1.0,6.0,2.5,Gaming,4,11.5,9.1
+566,Chloe Jenkins,16,Female,Riverbend,11th,10.5,7.2,95,3,0.2,9,8,4,1,3.5,180,20,9.5,0.0,1.0,Education,3,12.5,9.8
+567,Aurora Woods,16,Female,Clearwater,11th,7.5,5.8,78,4,0.5,7,6,8,1,2.5,120,15,2.1,4.5,0.9,Gaming,5,9.2,7.1
+568,Leo Sterling,17,Male,Starfall,11th,10.5,5.2,62,3,0.2,9,8,3,0,3.5,180,18,7.5,1.0,0.5,Social Media,2,12.0,9.2
+569,Ethan Thompson,17,Male,Ironridge,12th,8.5,5.0,75,3,0.5,7,6,5,0,2.5,150,18,4.0,4.0,0.0,Gaming,4,10.0,9.2
+570,Harper Miller,14,Female,Silverstream,9th,4.8,7.2,75,7,1.2,4,3,6,0,1.5,60,10,3.5,0.5,0.8,Social Media,8,6.5,3.2
+571,Quentin Foster,16,Other,Starfall,11th,9.5,5.0,55,2,0.2,9,8,3,0,3.5,180,18,2.5,6.5,0.5,Gaming,2,11.0,9.2
+572,Elara Vance,16,Female,Portsmith,11th,4.5,7.2,92,5,1.1,3,2,8,1,0.9,60,8,1.2,0.5,2.8,Education,9,6.0,2.1
+573,Jasper Blackwood,16,Male,Starfall,10th,7.5,6.0,75,4,0.5,7,6,5,0,2.5,120,15,1.2,5.5,0.8,Gaming,5,10.1,7.2
+574,Olivia Chen,16,Female,Starfall,11th,7.5,5.9,75,4,0.5,6,5,6,0,2.5,150,15,5.0,0.5,1.0,Social Media,5,9.0,7.2
+575,Ethan Chen,16,Male,Sunhaven,11th,7.5,5.2,78,5,0.5,6,5,6,0,2.1,120,15,4.5,0.5,0.2,Social Media,6,9.2,7.1
+576,Ethan Carter,16,Male,Clearwater,11th,7.5,5.5,79,5,1.2,6,5,7,0,2.5,150,15,2.1,3.0,1.0,Browsing,6,9.8,5.9
+577,Evelyn Thompson,16,Female,Clearwater,11th,7.5,5.0,70,4,1.2,6,5,6,0,2.5,150,15,2.1,1.8,0.5,Other,5,9.2,5.9
+578,Elara Vance,16,Female,Greenfield,10th,11.5,5.8,65,3,0.5,9,8,4,0,3.5,180,15,2.0,7.5,2.0,Gaming,3,13.2,9.5
+579,Zane Harding,16,Male,Riverbend,10th,7.5,5.0,75,5,1.1,6,5,6,1,2.5,110,15,4.5,1.0,0.5,Social Media,6,9.0,6.5
+580,Leo Thompson,14,Male,Clearwater,9th,6.5,5.5,72,5,1.0,6,5,6,0,1.5,120,15,2.0,1.5,0.5,Other,6,8.0,5.9
+581,Jasper Miller,16,Male,Greenfield,10th,8.5,5.0,72,5,0.5,7,6,5,0,2.5,120,15,2.0,5.5,1.0,Gaming,4,10.0,6.2
+582,Ethan Miller,16,Male,Starfall,11th,8.5,5.0,75,3,0.5,7,6,5,0,2.5,120,15,1.5,4.0,2.0,Gaming,4,11.0,7.2
+583,Chloe Evans,16,Female,Greenfield,10th,9.5,7.1,78,3,0.5,7,6,5,0,3.2,180,20,5.5,0.0,1.0,Social Media,4,11.2,8.5
+584,Ethan Thompson,16,Male,Ironridge,11th,4.5,7.2,75,5,1.2,3,2,6,0,1.5,80,15,2.8,0.5,1.2,Social Media,8,5.5,2.5
+585,Ethan Miller,16,Male,Starfall,10th,6.5,7.0,85,7,1.2,3,2,8,1,0.5,60,15,3.0,0.5,0.0,Social Media,8,9.0,2.5
+586,Alex Johnson,16,Other,Northwood,11th,7.5,5.8,78,5,0.5,6,5,5,0,2.1,120,15,3.2,2.5,0.3,Other,6,8.0,6.5
+587,Caleb Brooks,17,Male,Starfall,11th,10.5,5.2,65,3,0.2,9,8,4,1,3.5,180,18,2.1,7.5,0.9,Gaming,3,13.2,9.5
+588,Elara Vance,16,Female,Aethelgard,11th,7.5,5.0,72,4,0.5,7,6,5,0,2.5,150,15,5.0,1.0,1.5,Social Media,5,9.2,7.2
+589,Elara Vance,14,Female,Starfall,9th,3.5,7.0,85,8,1.5,3,2,8,1,1.0,40,7,0.5,0.0,0.7,Other,9,5.0,2.1
+590,Jaxson Miller,16,Male,Ironridge,11th,7.5,5.8,72,4,0.5,7,7,5,0,3.5,150,18,2.0,4.5,1.0,Gaming,3,10.2,7.1
+591,Chloe Parker,16,Female,Sunhaven,11th,4.5,7.1,88,8,1.2,3,2,8,1,0.8,55,10,2.5,0.0,0.5,Social Media,9,6.5,3.1
+592,Ethan Thompson,16,Male,Ironridge,11th,8.5,7.2,75,4,1.5,6,5,5,1,2.5,120,10,1.2,1.8,5.5,Education,6,10.5,7.3
+593,Elara Thorne,16,Female,Aethelgard,10th,9.5,5.0,75,4,0.5,8,9,5,0,3.5,180,18,2.0,6.0,1.5,Gaming,3,11.5,9.2
+594,Caleb Peterson,16,Male,Starfall,10th,4.5,7.2,85,3,1.1,3,2,8,1,1.0,65,8,0.5,3.0,1.0,Gaming,9,6.0,3.2
+595,Lily Chen,16,Female,Ironridge,10th,4.8,7.2,85,7,1.2,4,3,8,1,2.0,80,10,1.0,2.5,1.3,Gaming,8,6.5,3.2
+596,Elara Vance,16,Female,Starfall,11th,7.5,5.8,72,4,0.5,6,5,5,1,2.5,150,15,2.0,4.5,1.0,Gaming,4,10.2,7.2
+597,Leo Chen,16,Male,Riverbend,11th,10.5,5.5,55,3,0.2,9,8,4,0,3.5,180,18,1.0,7.0,0.5,Gaming,2,14.0,8.5
+598,Ethan Carter,16,Male,Greenfield,11th,7.5,5.5,75,5,1.2,6,5,6,1,2.5,120,15,4.8,1.0,0.7,Social Media,6,9.5,7.2
+599,Elara Vance,16,Female,Northwood,11th,6.5,7.2,88,7,1.2,6,5,8,0,2.1,110,15,1.5,0.5,4.5,Education,8,9.3,7.5
+600,Leo Sterling,16,Male,Aethelgard,11th,7.5,5.8,78,5,1.2,6,5,6,0,2.5,120,15,5.0,1.0,1.5,Social Media,6,9.0,7.1
+601,Kai Chen,16,Other,Silverstream,11th,9.5,5.0,85,7,1.2,3,2,8,0,2.1,150,15,0.5,7.8,1.2,Gaming,4,10.2,2.5
+602,Lily Chen,16,Female,Starfall,11th,7.5,5.5,78,5,0.5,6,5,8,0,1.5,120,15,5.2,0.8,0.5,Social Media,6,10.2,5.9
+603,Ethan Walker,16,Male,Riverbend,11th,7.5,6.0,75,4,1.2,6,5,6,1,2.5,150,15,4.0,0.5,2.0,Browsing,5,10.2,7.1
+604,Olivia Thompson,16,Female,Ironridge,11th,9.5,5.0,75,3,1.0,7,8,4,1,3.5,150,18,6.5,0.5,0.0,Social Media,3,12.0,9.2
+605,Caleb Thompson,16,Male,Riverbend,11th,10.5,5.5,72,3,0.5,8,9,4,0,3.5,180,20,1.2,1.8,0.5,Browsing,4,12.1,9.6
+606,Ethan Miller,16,Male,Sunhaven,10th,6.5,7.0,85,7,1.5,3,2,8,0,1.0,110,10,1.0,4.5,1.0,Gaming,8,9.0,3.2
+607,Ethan Hayes,16,Male,Sunhaven,11th,8.5,5.9,75,4,1.2,6,5,6,1,2.5,150,15,2.0,4.0,1.0,Gaming,5,10.2,7.2
+608,Elara Vance,16,Female,Silverstream,11th,9.8,5.5,65,3,0.4,8,8,4,0,3.5,180,18,2.5,4.1,0.2,Other,3,11.5,9.2
+609,Lily Chen,16,Female,Aethelgard,11th,10.5,5.0,65,3,0.2,8,7,4,0,3.5,180,20,2.1,6.5,0.3,Gaming,4,11.2,9.1
+610,Luna Peterson,17,Female,Clearwater,11th,10.5,5.2,65,3,0.5,8,8,3,0,4.1,180,20,3.5,3.0,0.0,Browsing,2,11.2,9.5
+611,Olivia Thompson,16,Female,Ironwood,11th,5.5,7.2,88,5,1.2,4,3,8,0,2.1,110,15,2.5,1.0,2.0,Education,8,8.5,7.2
+612,Anya Petrova,16,Female,Greenfield,10th,11.5,5.2,65,3,0.0,8,9,3,0,3.5,180,20,7.5,1.0,0.0,Social Media,2,14.0,9.2
+613,Elara Vance,16,Female,Greenfield,11th,9.5,6.0,75,4,0.5,7,6,5,0,2.5,150,15,1.2,5.8,0.5,Gaming,5,11.0,7.2
+614,Scarlett Hayes,16,Female,Starfall,11th,6.5,7.0,85,7,0.5,6,3,8,0,2.0,120,15,4.0,1.0,0.5,Social Media,7,8.5,6.2
+615,Elara Vance,16,Female,Starfall,11th,7.5,5.0,78,4,0.5,6,5,6,0,2.5,150,15,2.0,4.2,0.8,Gaming,5,9.0,7.2
+616,Ethan Evans,16,Male,Riverbend,11th,7.5,5.8,75,5,1.2,6,5,6,0,2.5,150,18,1.2,0.8,5.5,Education,6,9.0,5.8
+617,Ethan Carter,16,Male,Silverstream,11th,10.5,5.0,65,3,0.5,9,8,4,1,3.5,180,20,7.5,1.0,0.3,Social Media,3,12.0,9.5
+618,Ethan Grant,16,Male,Ironridge,11th,9.5,5.0,72,3,0.2,9,8,3,0,3.5,180,18,7.0,1.0,0.5,Social Media,2,11.0,9.2
+619,Willow Hayes,16,Female,Ironridge,11th,9.5,5.1,62,3,0.5,9,8,4,0,3.5,180,22,3.0,2.5,1.0,Browsing,3,11.2,8.5
+620,Chloe Miller,16,Female,Clearwater,11th,7.5,5.8,72,3,0.5,7,6,5,0,2.5,150,15,5.2,0.8,0.5,Social Media,4,9.0,6.5
+621,Lily Chen,16,Female,Starfall,11th,6.8,5.9,75,5,0.5,6,5,6,1,2.5,110,15,4.2,0.5,1.0,Social Media,6,8.5,5.5
+622,Ethan Clark,16,Male,Ironridge,11th,4.5,7.2,88,7,1.2,3,2,8,1,2.5,85,15,3.2,0.8,0.5,Social Media,8,6.0,2.5
+623,Chloe Davis,16,Female,Clearwater,11th,8.5,7.0,75,5,0.5,6,5,7,1,2.5,120,15,5.0,2.0,1.0,Browsing,6,10.2,5.5
+624,Ethan Walker,16,Male,Clearwater,11th,8.5,7.2,75,5,1.2,6,5,6,1,2.5,120,15,2.1,1.5,4.9,Education,6,10.5,6.2
+625,Alice Thompson,16,Female,Ironridge,11th,7.5,5.5,78,4,0.5,6,5,6,1,2.5,150,15,1.2,5.5,0.8,Gaming,5,9.0,7.2
+626,Ethan Harris,16,Male,Greenfield,11th,8.5,6.0,75,5,1.2,6,5,6,1,2.5,150,18,2.8,3.1,1.1,Other,6,10.2,5.5
+627,Anya Sharma,14,Female,Aethelgard,9th,3.5,7.0,78,8,1.2,3,2,6,0,1.0,80,10,2.2,0.0,0.3,Social Media,8,5.0,2.1
+628,Ava Sterling,16,Female,Ironridge,11th,8.5,6.0,75,4,0.5,6,5,6,1,2.5,120,10,2.0,4.5,1.0,Gaming,5,10.0,7.2
+629,Elara Vance,16,Female,Aethelgard,11th,10.5,5.1,65,3,0.2,8,7,4,0,2.5,180,18,2.1,6.5,1.9,Gaming,2,12.0,9.3
+630,Lily Evans,16,Female,Starfall,11th,7.5,7.0,85,5,1.0,6,5,8,0,2.5,150,15,4.5,1.0,0.5,Social Media,7,9.0,7.1
+631,Chloe Bennett,16,Female,Starfall,10th,10.5,5.1,55,3,0.2,9,8,3,0,3.5,180,15,2.3,6.5,1.7,Gaming,2,12.0,9.2
+632,Olivia Bennett,16,Female,Clearwater,11th,7.5,5.0,75,4,0.5,7,6,5,0,2.5,150,18,1.1,4.5,0.3,Gaming,5,9.0,7.2
+633,Ethan Miller,14,Male,Greenfield,9th,3.5,7.0,75,5,1.2,3,2,6,0,0.5,70,8,2.5,0.0,0.5,Social Media,6,5.0,2.1
+634,Ethan Clark,16,Male,Sunhaven,11th,6.5,5.8,78,4,0.5,6,5,6,1,2.0,110,15,2.5,3.0,0.7,Gaming,5,9.0,7.2
+635,Anya Petrova,16,Female,Northwood,10th,7.5,7.0,78,7,1.2,6,5,8,1,2.5,120,15,3.0,2.0,2.5,Education,6,10.1,7.2
+636,Anya Sharma,16,Female,Riverbend,11th,8.5,6.0,78,5,1.0,6,5,6,0,2.5,120,15,4.5,2.0,1.0,Social Media,5,10.0,7.5
+637,Willow Brooks,16,Female,Northwood,11th,4.5,7.2,88,7,1.1,3,2,8,1,0.9,80,15,3.0,0.5,1.0,Social Media,8,6.5,2.5
+638,Ethan Thompson,16,Male,Silverstream,10th,4.5,7.0,75,5,0.5,3,2,6,1,1.0,80,10,3.2,0.5,0.2,Social Media,8,5.5,2.5
+639,Ethan Miller,16,Male,Riverbend,11th,7.5,5.0,75,4,0.5,8,7,5,0,2.5,150,15,2.1,1.0,4.4,Education,3,10.5,8.9
+640,Eleanor Vance,14,Female,Clearwater,9th,6.8,7.0,78,5,1.2,5,3,6,0,2.5,120,18,2.2,0.0,0.8,Browsing,6,9.5,5.5
+641,Caleb Sterling,17,Male,Sunhaven,11th,10.5,5.8,72,3,0.5,8,7,4,0,3.5,180,20,2.1,1.2,5.2,Education,3,14.5,9.5
+642,Olivia Chen,17,Female,Aethelgard,11th,10.5,5.1,92,5,0.5,7,6,8,0,2.5,180,20,1.1,0.5,8.9,Education,3,12.0,9.8
+643,Liam Carter,16,Male,Greenfield,10th,4.5,5.5,85,7,1.5,3,3,8,1,1.2,80,15,2.1,2.0,0.4,Gaming,6,8.0,3.2
+644,Lily Petrova,16,Female,Starfall,11th,9.5,5.0,75,3,0.5,8,7,5,0,3.5,180,15,0.8,0.2,8.5,Education,4,10.5,9.1
+645,Ethan Carter,16,Male,Ironridge,10th,7.5,5.1,75,4,0.5,6,5,6,0,2.2,120,15,4.5,1.2,0.8,Social Media,5,10.1,7.2
+646,Arthur Benson,16,Male,Portsmith,11th,6.1,7.5,88,7,1.2,4,3,8,1,2.5,85,15,3.5,0.5,1.0,Social Media,8,8.5,2.5
+647,Liam Henderson,16,Male,Clearwater,11th,8.5,5.0,75,5,1.2,6,5,6,0,2.5,120,15,3.5,2.0,1.0,Browsing,5,10.0,6.1
+648,Chloe Thompson,16,Female,Riverbend,11th,7.8,5.5,79,8,0.5,6,5,6,0,2.5,150,18,5.5,0.5,1.3,Social Media,6,10.5,6.2
+649,Eliza Harding,16,Female,Riverbend,10th,7.5,5.8,72,5,1.2,6,5,5,0,2.5,180,18,4.0,2.0,0.5,Social Media,6,9.5,6.2
+650,Ethan Mitchell,16,Male,Starfall,11th,10.5,5.0,75,3,1.2,8,7,5,1,2.1,150,20,1.5,0.5,8.5,Education,4,12.0,9.2
+651,Liam Thompson,16,Male,Silverstream,11th,3.5,6.0,78,7,1.2,4,3,6,1,1.5,80,15,2.5,0.5,0.5,Social Media,8,5.0,2.5
+652,Eliza Vance,16,Female,Sunhaven,11th,7.5,5.8,78,4,1.1,6,5,6,1,2.5,120,15,1.2,0.5,3.8,Education,5,9.2,5.5
+653,Ethan Miller,16,Male,Riverbend,10th,6.5,7.0,85,5,1.2,4,3,8,0,1.5,110,15,0.5,0.0,5.0,Education,7,8.5,5.5
+654,Ava Sterling,16,Female,Sunhaven,11th,8.5,7.0,75,4,0.5,6,5,6,0,2.5,150,15,2.1,4.5,1.9,Gaming,5,10.2,7.0
+655,Elara Vance,16,Female,Starfall,11th,9.5,7.0,75,4,1.0,6,5,6,0,2.5,150,15,1.0,6.5,2.0,Gaming,5,12.0,7.2
+656,Alex Johnson,16,Other,Silverstream,10th,7.5,5.5,85,3,0.5,7,6,5,0,2.0,150,15,1.5,4.0,0.5,Gaming,4,9.0,7.5
+657,Ethan Miller,16,Male,Greenfield,11th,7.8,6.2,75,4,0.5,7,6,5,1,2.5,150,18,5.5,1.0,0.5,Social Media,5,9.5,6.1
+658,Ethan Carter,16,Male,Greenfield,11th,7.5,5.5,72,4,0.5,7,6,5,0,2.5,120,15,1.2,4.5,0.8,Gaming,6,9.0,7.2
+659,Thomas Miller,13,Male,Ironridge,8th,3.5,7.1,92,8,0.5,3,2,8,0,0.8,55,15,1.9,0.5,1.0,Social Media,9,5.0,2.5
+660,Chloe Bennett,16,Female,Greenfield,11th,8.5,7.0,75,5,1.0,6,5,6,1,2.5,120,15,5.5,1.0,1.0,Social Media,5,10.0,7.2
+661,Ethan Miller,16,Male,Greenfield,11th,7.5,5.8,75,4,1.2,7,6,5,1,2.5,150,18,5.5,1.0,0.5,Social Media,5,9.2,7.2
+662,Isabella Chen,16,Female,Starfall,11th,6.5,7.2,88,8,1.5,3,3,8,1,2.0,75,15,4.5,0.8,0.5,Social Media,6,8.0,3.8
+663,Chloe Davison,16,Female,Aethelgard,11th,8.5,7.1,75,4,0.5,6,5,6,1,2.5,120,15,2.0,4.5,1.0,Gaming,5,10.2,7.2
+664,Eliza Sterling,16,Female,Clearwater,11th,4.5,7.2,88,8,1.5,3,2,8,1,1.1,75,10,2.5,0.0,0.5,Social Media,9,5.8,3.1
+665,Ethan Thompson,16,Male,Starfall,11th,9.5,7.2,78,4,0.5,7,6,5,0,2.5,150,18,3.2,2.1,1.5,Other,6,12.3,7.1
+666,Ethan Walker,16,Male,Riverbend,11th,6.5,5.5,75,5,1.2,6,5,6,1,2.0,120,15,2.5,0.5,0.3,Other,6,9.0,6.2
+667,Amber Hughes,16,Female,Greenfield,11th,7.5,5.8,78,4,0.5,6,5,6,1,2.5,150,15,1.2,5.1,0.8,Gaming,5,9.2,7.3
+668,Ethan Thorne,16,Male,Aethelgard,11th,6.5,5.8,72,4,1.2,6,5,5,0,2.1,150,18,2.5,1.8,0.4,Browsing,6,8.0,5.5
+669,Aurora Vance,16,Female,Sunhaven,11th,7.5,5.8,75,4,0.5,6,5,6,0,2.0,120,15,5.0,0.5,1.0,Social Media,6,9.0,7.2
+670,Ethan Miller,16,Male,Ironridge,10th,7.5,5.0,78,4,0.5,6,5,6,1,2.5,120,15,1.5,5.0,1.0,Gaming,5,10.2,7.1
+671,Ethan Miller,16,Male,Aethelgard,11th,3.5,7.2,88,7,1.1,3,2,8,1,0.5,55,8,0.5,2.8,0.2,Gaming,8,5.5,2.5
+672,Olivia Chen,13,Female,Riverbend,8th,4.5,7.0,75,5,1.2,3,2,6,0,0.5,60,5,1.0,2.0,0.5,Gaming,8,5.5,2.1
+673,Leo Chen,16,Male,Sunhaven,11th,8.5,5.5,78,5,0.5,6,5,7,0,2.0,120,15,2.5,5.0,1.0,Gaming,6,10.0,7.2
+674,Maya Chen,16,Female,Sunhaven,11th,9.5,5.0,65,3,0.5,8,9,4,0,3.5,180,15,6.5,1.0,2.0,Social Media,3,12.1,9.2
+675,Ethan Miller,16,Male,Riverbend,11th,8.5,6.0,75,4,0.5,7,6,5,1,2.5,150,15,2.0,4.5,1.0,Gaming,5,10.5,7.2
+676,Elara Vance,14,Female,Silverstream,9th,4.5,7.0,78,4,1.2,3,2,5,1,1.0,55,8,0.8,3.0,0.7,Gaming,6,5.5,3.2
+677,Leo Thompson,16,Male,Starfall,11th,8.5,7.0,88,7,1.5,3,2,8,0,2.0,85,15,4.0,1.0,3.5,Education,8,10.5,2.5
+678,Ethan Peterson,16,Male,Riverbend,11th,6.5,5.8,75,4,1.2,6,5,5,1,2.5,110,15,3.2,1.1,0.8,Browsing,6,8.5,5.5
+679,Ethan Carter,16,Male,Greenfield,11th,7.5,5.5,72,4,1.2,6,5,6,1,2.1,120,15,3.0,2.5,0.8,Other,5,9.2,6.1
+680,Darius Bellwether,16,Male,Starfall,11th,9.5,5.5,65,3,0.5,8,7,4,0,3.5,180,15,6.5,0.0,1.0,Social Media,3,11.0,9.2
+681,Ethan Miller,16,Male,Starfall,10th,8.5,5.5,78,5,1.2,6,5,6,1,2.0,110,15,4.0,2.5,1.0,Browsing,6,9.2,5.9
+682,Olivia Chen,16,Female,Sunhaven,11th,7.8,5.5,75,4,0.5,6,5,6,0,2.5,120,15,5.2,1.1,1.0,Social Media,5,9.5,6.2
+683,Aurora Blake,16,Female,Silverstream,11th,3.5,7.0,92,8,1.2,3,2,8,0,0.5,45,8,0.5,0.3,0.7,Other,9,5.0,2.1
+684,Ethan Miller,16,Male,Portsmith,11th,6.5,7.0,75,7,1.2,6,5,6,1,2.0,150,15,1.0,0.5,4.0,Education,5,9.0,5.5
+685,Elara Vance,16,Female,Ironridge,11th,8.5,5.5,75,7,1.2,6,5,7,1,2.0,120,15,2.5,3.0,1.2,Other,6,10.2,7.1
+686,Chloe Davies,16,Female,Riverbend,11th,7.5,5.5,70,3,0.5,7,6,5,0,2.5,150,18,5.5,0.5,1.5,Social Media,4,10.2,6.2
+687,Leo Ashton,16,Male,Clearwater,10th,7.5,5.5,88,7,1.5,4,3,6,1,2.5,120,15,2.1,4.0,1.4,Gaming,8,10.5,3.2
+688,Ethan Foster,17,Male,Silverstream,11th,7.5,5.8,76,3,0.5,7,6,4,0,2.5,150,15,2.2,4.5,0.8,Gaming,5,10.2,7.1
+689,Chloe Davis,14,Female,Riverbend,9th,6.3,7.0,88,5,1.2,3,2,8,1,0.5,75,10,1.0,0.5,4.8,Education,8,8.0,2.2
+690,Ethan Davis,16,Male,Greenfield,10th,4.5,7.0,88,5,1.2,3,2,8,0,0.5,75,10,2.5,0.5,1.0,Social Media,8,6.0,2.5
+691,Liam Thompson,16,Male,Clearwater,10th,7.5,6.0,75,5,1.0,7,6,5,1,2.5,150,15,1.0,0.5,5.5,Education,6,9.0,5.9
+692,Elara Vance,16,Female,Aethelgard,11th,7.8,5.0,75,3,0.2,7,6,5,0,2.5,150,15,2.0,5.5,0.3,Gaming,4,8.5,6.5
+693,Ethan Carter,16,Male,Greenfield,11th,8.5,5.5,75,4,0.5,7,6,5,0,2.0,120,15,1.0,5.0,1.2,Gaming,6,11.2,7.8
+694,Ethan Davies,16,Male,Clearwater,11th,4.5,7.2,75,7,1.2,4,3,8,1,0.5,80,10,1.0,0.5,0.5,Other,8,6.0,2.1
+695,Ethan Mitchell,17,Male,Starfall,11th,9.5,5.8,65,3,0.2,8,7,4,0,2.5,180,15,7.8,0.1,0.0,Social Media,2,11.2,9.2
+696,Maya Sterling,16,Female,Greenfield,11th,8.5,5.5,75,4,1.2,6,5,6,0,2.5,120,10,4.0,2.0,1.5,Browsing,5,10.5,5.9
+697,Elara Vance,17,Female,Portsmith,11th,10.5,5.8,55,3,0.2,9,8,4,1,3.5,180,18,2.1,7.8,0.6,Gaming,2,12.5,9.2
+698,Ethan Walker,16,Male,Starfall,10th,7.5,5.5,70,3,0.2,6,5,6,1,2.1,150,18,1.5,5.0,0.5,Gaming,4,9.8,6.2
+699,Isabella Sterling,16,Female,Sunhaven,11th,9.5,5.0,65,3,0.5,8,9,4,0,3.5,180,18,7.5,0.5,1.0,Social Media,3,11.2,9.2
+700,Leo Vance,16,Male,Riverbend,11th,8.5,5.0,75,5,0.5,7,6,5,1,2.5,120,15,5.0,1.5,2.0,Social Media,6,10.0,7.5
+701,Caleb Williams,16,Male,Starfall,10th,7.5,5.2,78,4,0.5,7,6,5,0,2.1,150,18,1.2,5.5,0.8,Gaming,5,10.2,7.1
+702,Ethan Miller,16,Male,Riverbend,11th,4.5,7.1,75,5,1.2,3,2,6,0,0.9,70,15,2.1,0.5,1.9,Social Media,5,6.0,3.5
+703,Ethan Smith,16,Male,Riverbend,10th,7.5,5.0,65,3,0.5,7,6,5,1,3.0,150,15,2.5,4.0,0.5,Gaming,4,9.0,6.5
+704,Ethan Turner,16,Male,Riverbend,11th,9.5,5.0,55,3,0.5,9,8,4,0,3.5,180,20,7.2,1.0,0.3,Social Media,2,11.0,9.2
+705,Ethan Miller,17,Male,Portsmith,11th,6.8,7.5,88,7,1.5,3,2,8,1,2.1,75,15,0.5,0.3,5.8,Education,9,8.2,2.5
+706,Anya Petrova,16,Female,Sunhaven,10th,10.5,5.0,55,3,0.5,8,9,4,0,3.0,180,18,1.5,7.5,1.5,Gaming,3,13.0,9.2
+707,Liam Anderson,16,Male,Portsmith,11th,3.5,7.0,85,7,1.0,3,2,8,1,0.5,40,8,1.2,0.5,1.0,Browsing,6,5.0,2.1
+708,Leo Parker,16,Male,Sunhaven,11th,6.5,7.2,88,7,1.1,3,2,8,0,1.5,40,10,1.5,0.5,4.0,Education,8,8.0,2.5
+709,Willow Hayes,14,Female,Starfall,9th,4.5,7.0,88,8,1.2,3,2,8,0,1.0,45,8,2.5,0.5,0.2,Social Media,9,5.0,2.1
+710,Ethan Walker,16,Male,Sunhaven,10th,8.5,7.0,75,4,0.5,6,5,6,1,2.5,120,15,2.0,5.5,1.0,Gaming,5,10.2,7.2
+711,Elara Vance,16,Female,Starfall,11th,4.5,7.2,92,7,1.5,3,2,8,1,0.5,55,8,0.4,0.3,3.8,Education,9,5.5,2.5
+712,Ethan Thompson,16,Male,Starfall,10th,7.5,5.8,75,4,0.5,7,6,5,0,2.1,150,18,5.2,1.0,1.3,Social Media,5,9.0,7.2
+713,Willow Thompson,16,Female,Silverstream,11th,9.5,7.0,72,3,1.2,6,5,6,0,2.5,150,15,2.0,5.5,1.0,Gaming,5,11.0,7.3
+714,Ethan Miller,16,Male,Riverbend,11th,8.5,5.5,75,4,1.2,6,5,6,1,2.5,120,15,3.5,0.0,1.0,Browsing,5,10.0,6.2
+715,Caleb Thompson,16,Male,Greenfield,11th,7.1,5.8,75,4,0.5,6,5,5,0,2.1,120,15,1.2,4.5,0.8,Gaming,5,9.5,7.3
+716,Luna Vance,16,Female,Starfall,11th,9.5,5.1,65,3,0.2,9,8,4,0,3.0,180,18,7.0,0.5,0.8,Social Media,3,12.5,9.2
+717,Isabella Thorne,16,Female,Ironridge,11th,7.5,5.8,75,4,0.5,6,6,5,1,2.5,120,15,2.1,4.5,0.9,Gaming,5,9.2,7.1
+718,Olivia Vance,16,Female,Portsmith,11th,8.5,5.5,72,4,1.1,6,5,6,0,2.1,120,15,5.0,2.0,1.0,Social Media,5,10.2,5.9
+719,Elara Vance,16,Female,Aethelgard,11th,7.5,5.9,65,3,0.5,8,7,5,0,2.5,150,18,2.1,4.2,0.7,Gaming,4,9.3,7.1
+720,Ethan Miller,16,Male,Greenfield,11th,6.5,5.5,75,5,1.0,6,5,6,0,2.1,120,15,4.5,0.8,0.5,Social Media,6,8.0,7.2
+721,Ethan Miller,16,Male,Riverbend,11th,7.5,6.2,75,5,0.5,7,6,5,1,2.1,150,15,1.2,4.8,1.5,Gaming,4,9.8,7.2
+722,Isabelle Dubois,16,Female,Greenfield,11th,7.5,5.0,72,4,0.5,6,5,6,0,2.1,120,15,2.5,4.0,0.5,Gaming,5,9.0,7.1
+723,Leo Thompson,14,Male,Silverstream,9th,4.5,7.2,75,5,1.1,3,2,6,1,1.5,45,10,3.0,0.5,1.0,Social Media,8,6.0,2.5
+724,Aurora Vance,13,Female,Clearwater,8th,4.5,7.2,92,8,1.2,3,2,9,1,1.5,70,8,2.5,0.5,1.0,Social Media,9,5.5,2.1
+725,Ethan Miller,16,Male,Clearwater,11th,6.5,7.0,85,5,0.5,6,5,7,0,2.0,110,15,4.5,0.8,0.7,Social Media,6,8.0,5.5
+726,Ethan Miller,14,Male,Greenfield,9th,4.8,7.2,85,7,1.5,3,2,8,0,1.1,80,10,1.2,2.5,1.1,Gaming,6,6.5,3.2
+727,Alex Finch,16,Other,Portsmith,11th,10.5,5.8,55,3,0.5,8,9,4,0,3.5,180,15,7.5,1.0,1.0,Social Media,2,12.0,9.5
+728,Ethan Walker,17,Male,Starfall,11th,9.5,6.0,88,5,1.2,3,2,8,1,2.5,120,15,3.0,2.0,4.5,Education,8,11.0,7.2
+729,Ethan Miller,16,Male,Greenfield,11th,3.5,7.0,88,7,1.2,3,2,8,1,1.5,50,8,1.8,0.4,0.2,Browsing,8,4.5,2.5
+730,Chloe Evans,16,Female,Greenfield,11th,7.5,5.0,72,5,1.1,6,5,5,0,2.5,150,15,5.5,0.8,0.2,Social Media,6,9.2,7.2
+731,Anya Petrova,16,Female,Starfall,11th,10.5,5.5,72,2,0.5,8,7,4,0,3.5,180,18,8.2,0.5,0.3,Social Media,3,12.1,9.0
+732,Jessica Smith,14,Female,Clearwater,9th,3.1,7.0,78,7,1.2,4,3,8,1,0.5,85,10,2.5,0.0,0.0,Social Media,8,4.5,2.1
+733,Aurora Nightingale,13,Female,Clearwater,8th,4.5,7.0,78,5,1.2,3,2,8,1,1.0,60,10,2.8,0.5,0.7,Social Media,8,6.0,3.5
+734,Anya Petrova,16,Female,Clearwater,11th,8.5,5.5,92,4,0.5,7,6,8,0,2.5,150,18,1.1,0.9,5.2,Education,5,10.2,8.9
+735,Olivia Chen,16,Female,Greenfield,10th,6.5,7.0,75,5,1.2,7,6,5,0,2.1,120,15,1.5,0.5,4.0,Education,6,8.0,5.5
+736,Ethan Miller,16,Male,Riverbend,11th,6.5,5.9,85,4,0.5,6,5,8,0,1.2,120,15,4.2,1.0,0.3,Social Media,6,8.0,5.5
+737,Willow Sterling,16,Female,Starfall,11th,7.5,5.8,75,5,1.2,6,5,6,0,2.5,120,18,2.8,1.1,1.2,Browsing,6,10.2,5.5
+738,Isabella Thompson,16,Female,Clearwater,11th,7.5,5.8,75,5,0.5,7,6,5,1,2.5,150,15,5.2,1.0,0.3,Social Media,6,10.2,6.1
+739,Maya Evans,16,Female,Clearwater,10th,4.5,7.0,75,5,1.2,6,3,5,0,1.5,80,8,1.2,2.8,0.5,Gaming,6,6.0,2.5
+740,Kai Tran,16,Other,Starfall,11th,7.2,5.5,78,5,0.5,7,6,5,0,1.5,120,15,5.1,1.2,0.8,Social Media,6,9.5,7.1
+741,Olivia Thompson,16,Female,Sunhaven,11th,6.2,5.8,74,7,1.2,6,5,6,0,2.5,120,15,4.0,0.5,1.7,Social Media,8,8.5,5.9
+742,Cody Miller,16,Male,Riverbend,10th,9.5,5.0,65,2,0.2,8,7,4,0,3.5,180,15,7.0,0.5,1.0,Social Media,3,11.0,9.2
+743,Ethan Chen,16,Male,Northwood,11th,7.5,5.5,78,4,1.2,7,6,5,0,2.5,150,15,4.5,1.0,0.2,Social Media,5,9.0,7.2
+744,Liam Miller,16,Male,Greenfield,11th,9.5,5.8,72,3,0.5,8,7,4,0,3.1,180,18,2.0,1.5,6.0,Education,3,11.0,9.1
+745,Ethan Miller,16,Male,Ironridge,11th,4.5,7.8,85,7,1.2,3,2,8,1,0.5,80,10,2.1,0.5,1.9,Social Media,8,6.0,3.2
+746,Elara Vance,14,Female,Aethelgard,9th,4.5,7.1,92,8,1.2,3,2,8,0,1.5,50,8,0.5,0.3,3.7,Education,9,6.0,2.5
+747,Chloe Anderson,16,Female,Starfall,10th,10.5,5.0,72,3,0.5,8,7,4,1,3.5,180,20,2.0,7.5,1.0,Gaming,3,13.2,8.9
+748,Ethan Parker,16,Male,Starfall,10th,4.5,7.0,92,8,1.5,3,2,6,1,0.5,45,10,0.5,0.2,3.8,Education,9,6.0,2.1
+749,Aurora Bennett,16,Female,Ironridge,11th,7.5,5.0,75,4,0.5,6,5,6,1,2.5,150,15,1.2,5.1,1.0,Gaming,5,10.2,7.2
+750,Elara Vance,16,Female,Starfall,10th,7.5,5.1,78,4,0.5,6,5,6,1,2.5,150,15,4.2,0.5,0.8,Social Media,5,9.2,7.1
+751,Leo Chen,16,Male,Silverstream,11th,8.5,5.5,72,3,0.5,7,6,5,0,2.5,150,18,3.0,4.5,1.0,Gaming,5,10.2,7.1
+752,Ethan Miller,16,Male,Northwood,11th,9.5,5.5,72,4,0.5,8,7,5,0,3.1,180,20,1.2,0.5,7.8,Education,3,11.2,9.1
+753,Chloe Evans,16,Female,Portsmith,11th,7.5,5.1,75,5,0.5,6,5,6,0,2.5,120,15,4.2,1.0,0.5,Social Media,6,9.2,5.5
+754,Lily Chen,14,Female,Riverbend,9th,4.5,7.0,88,8,1.2,3,2,8,1,1.5,60,10,2.5,0.5,1.0,Social Media,7,6.0,3.2
+755,Isabelle Thompson,16,Female,Clearwater,11th,4.5,7.2,88,7,1.2,3,2,8,0,1.5,85,15,2.0,0.5,1.0,Browsing,8,6.0,2.5
+756,Ava Thompson,16,Female,Silverstream,11th,7.5,5.5,75,5,1.2,6,5,6,0,2.0,120,15,2.5,0.5,4.0,Education,6,9.0,7.3
+757,Sarah Johnson,14,Female,Riverbend,9th,4.5,7.0,75,7,1.0,3,2,6,0,0.5,60,8,1.2,0.5,1.0,Other,8,6.0,3.1
+758,Olivia Chen,16,Female,Silverstream,11th,4.2,7.0,92,8,1.5,3,2,8,1,1.1,75,15,2.5,0.5,0.2,Social Media,9,6.0,2.0
+759,Lily Chen,14,Female,Greenfield,9th,4.5,7.0,85,7,1.5,3,3,8,1,2.0,70,10,2.5,0.0,1.0,Social Media,6,5.0,4.2
+760,Caleb Thompson,16,Male,Greenfield,10th,9.5,5.0,72,3,0.5,9,8,6,0,3.5,180,20,7.0,1.0,0.0,Social Media,4,11.5,9.2
+761,Anya Petrova,16,Female,Greenfield,11th,7.5,6.0,75,5,1.2,6,5,6,0,2.5,150,18,4.0,1.0,1.5,Browsing,8,9.0,7.1
+762,Ethan Thompson,16,Male,Riverbend,11th,6.8,5.5,78,5,1.2,6,5,6,0,2.5,150,18,1.5,2.0,3.3,Education,6,9.5,5.9
+763,Evelyn Davis,16,Female,Sunhaven,10th,6.5,7.0,85,5,1.0,3,2,8,1,2.0,110,10,1.0,4.5,1.0,Gaming,6,8.0,2.5
+764,Olivia Chen,16,Female,Starfall,11th,6.5,7.0,78,5,1.2,7,6,5,1,2.5,120,15,2.0,1.0,3.5,Education,6,8.5,5.9
+765,Bella Thompson,16,Female,Riverbend,11th,6.5,5.8,75,5,1.2,6,5,6,0,2.5,80,15,1.2,0.5,4.8,Education,8,9.2,5.5
+766,Leo Sterling,16,Male,Clearwater,10th,7.5,5.2,70,5,0.5,7,6,5,0,2.5,150,15,4.5,1.2,0.8,Social Media,4,9.2,5.1
+767,Ethan Walker,16,Male,Sunhaven,10th,4.5,7.0,75,5,1.2,4,3,6,0,1.0,60,8,2.5,0.5,0.3,Social Media,8,6.0,2.5
+768,Ethan Hayes,16,Male,Northwood,11th,7.5,5.8,75,5,1.2,6,5,6,0,1.5,120,15,2.5,2.0,1.0,Browsing,5,9.2,7.1
+769,Ethan Miller,16,Male,Clearwater,11th,9.5,7.2,78,3,1.2,6,5,6,1,2.5,120,15,2.1,3.0,4.4,Education,5,11.5,7.1
+770,Ethan Wallace,16,Male,Clearwater,11th,4.5,7.2,88,7,1.5,3,2,8,0,0.5,75,15,1.2,0.8,1.0,Other,6,5.5,2.3
+771,Ethan Miller,17,Male,Riverbend,11th,10.5,5.0,75,3,0.5,9,8,4,0,2.5,180,18,4.0,5.0,1.0,Other,2,14.0,9.5
+772,Chloe Adams,16,Female,Sunhaven,11th,7.5,5.0,75,5,0.5,7,6,5,0,2.5,150,15,5.5,1.0,1.0,Social Media,6,9.0,7.2
+773,Chloe Peterson,16,Female,Ironridge,11th,8.5,5.0,75,4,0.5,8,7,5,0,2.5,150,15,2.0,4.5,1.0,Gaming,3,10.0,7.2
+774,Everly Jenkins,16,Female,Ironwood,11th,7.5,5.9,78,5,0.5,6,5,6,1,2.1,150,20,4.2,1.8,1.0,Social Media,6,9.5,6.5
+775,Olivia Thompson,16,Female,Northwood,10th,10.5,5.1,72,3,0.5,8,7,4,0,3.5,180,18,1.2,7.8,1.5,Gaming,3,13.2,9.3
+776,Olivia Chen,16,Female,Clearwater,10th,9.3,5.8,55,3,0.5,9,8,4,0,3.2,180,15,2.1,6.5,0.7,Gaming,2,11.5,9.2
+777,Willow Thompson,16,Female,Starfall,11th,4.5,7.0,85,7,1.2,4,3,8,0,2.0,80,10,2.5,0.5,1.0,Social Media,8,6.0,2.9
+778,Ethan Carter,16,Male,Greenfield,10th,8.5,7.0,88,7,1.2,4,3,9,1,2.5,150,15,1.5,5.0,2.0,Gaming,8,10.5,3.5
+779,Isabella Sterling,16,Female,Sunhaven,10th,9.5,5.0,72,4,0.5,8,7,5,0,3.5,180,18,2.0,1.5,6.0,Education,3,10.0,8.5
+780,Liam Thompson,14,Male,Northwood,9th,4.5,7.0,88,7,1.5,3,2,8,1,0.5,60,15,0.8,0.5,3.2,Education,9,6.8,2.9
+781,Aurora Vance,16,Female,Aethelgard,11th,7.5,5.0,78,5,1.2,6,5,6,0,2.5,120,15,4.5,1.0,0.5,Social Media,6,9.0,5.5
+782,Zephyr Blackwood,16,Other,Silverstream,11th,8.5,5.5,75,4,0.5,6,5,6,1,2.5,120,15,2.0,5.0,1.5,Gaming,5,10.2,7.1
+783,Eliza Thompson,16,Female,Northwood,11th,7.2,5.9,78,5,0.5,6,5,6,0,2.1,120,15,4.5,0.8,1.9,Social Media,6,9.5,7.5
+784,Leo Vance,16,Male,Starfall,10th,4.1,7.0,78,7,1.2,3,2,8,1,1.0,85,10,2.5,0.5,1.1,Social Media,8,6.5,3.2
+785,Willow Turner,14,Female,Sunhaven,9th,4.5,7.0,75,5,1.2,3,2,6,0,0.5,60,10,2.8,0.5,0.2,Social Media,8,5.0,2.5
+786,Isabella Chen,16,Female,Greenfield,11th,7.5,5.8,75,4,1.2,6,5,6,0,2.5,120,15,4.5,0.5,1.0,Social Media,5,9.0,7.2
+787,Eleanor Vance,16,Female,Greenfield,11th,7.5,7.2,92,7,1.2,3,2,8,1,2.1,60,15,1.1,4.5,0.4,Gaming,8,9.8,2.5
+788,Ethan Miller,16,Male,Northwood,11th,4.5,7.0,75,5,1.5,4,3,6,0,2.1,80,10,1.2,2.8,0.5,Gaming,5,6.0,3.1
+789,Luna Evans,16,Female,Riverbend,11th,7.5,5.0,72,4,0.5,6,5,6,0,2.5,120,15,3.0,3.5,0.8,Gaming,5,9.2,7.1
+790,Alex Chen,16,Other,Ironridge,11th,7.5,5.0,72,4,0.5,6,5,5,0,2.0,120,15,2.0,4.0,1.0,Gaming,5,9.0,6.5
+791,Alex Chen,16,Other,Starfall,11th,8.5,5.5,75,4,0.5,6,5,5,0,2.0,150,15,5.5,1.0,0.5,Social Media,6,9.0,7.5
+792,Ethan Carter,16,Male,Starfall,11th,10.5,5.2,65,3,0.2,8,9,4,0,3.5,180,15,7.5,1.2,0.3,Social Media,3,14.2,9.5
+793,Ethan Miller,16,Male,Greenfield,11th,4.5,7.1,75,7,1.2,3,2,8,0,1.5,60,8,2.5,0.8,1.2,Social Media,8,5.8,2.1
+794,Penelope Adams,16,Female,Northwood,11th,4.5,7.1,88,8,1.2,3,2,8,1,1.5,55,15,3.0,0.5,0.2,Social Media,9,6.0,2.5
+795,Penelope Davies,16,Female,Northwood,11th,7.5,5.9,78,4,0.5,6,5,6,0,2.1,120,15,1.9,4.2,1.3,Gaming,6,9.2,7.1
+796,Ethan Baker,16,Male,Greenfield,11th,4.5,7.2,88,7,1.5,3,2,8,0,1.2,75,10,0.5,0.2,3.8,Education,8,5.5,2.1
+797,Elara Vance,16,Female,Starfall,11th,10.5,5.1,55,3,0.3,9,8,3,0,3.2,180,20,1.5,7.0,0.5,Gaming,2,13.2,9.5
+798,Anya Sharma,16,Female,Ironridge,11th,10.5,5.0,55,3,0.5,8,9,4,0,3.5,180,20,8.5,0.5,1.5,Social Media,3,14.0,9.2
+799,Nova Sterling,16,Other,Starfall,11th,10.5,5.0,65,2,0.2,8,9,3,0,3.5,180,18,1.0,7.5,0.5,Gaming,3,13.0,9.2
+800,Ethan Davies,16,Male,Northwood,11th,7.5,5.1,72,4,0.5,6,5,6,0,2.5,150,15,1.1,5.0,0.5,Gaming,5,9.2,7.3
+801,Elara Vance,16,Female,Silverstream,11th,9.5,5.0,70,3,0.5,8,7,5,1,3.5,180,20,1.5,2.0,6.0,Education,4,12.5,9.2
+802,Caleb Thompson,16,Male,Ironridge,11th,9.8,5.1,55,3,0.5,8,7,3,0,3.5,180,15,6.5,2.0,1.3,Social Media,2,12.5,9.2
+803,Ziggy O'Connell,14,Other,Aethelgard,9th,4.5,7.0,75,5,1.2,4,5,6,0,1.5,60,8,0.5,1.0,3.0,Education,5,6.0,2.1
+804,Ethan Miller,16,Male,Riverbend,11th,8.5,5.5,78,4,1.2,6,5,6,0,2.5,150,15,0.5,0.2,3.0,Browsing,5,9.0,5.5
+805,Caleb Harrison,16,Male,Starfall,10th,9.5,5.2,55,3,0.2,8,8,3,0,3.2,180,15,2.1,6.5,0.9,Gaming,2,11.0,8.9
+806,Ava Thompson,16,Female,Silverstream,11th,6.5,7.2,88,7,1.2,4,3,8,0,2.1,120,15,2.5,1.0,3.0,Education,8,9.0,7.1
+807,Ethan Carter,16,Male,Silverstream,11th,7.5,5.8,75,4,0.5,7,6,5,0,2.3,150,15,4.5,1.0,0.2,Social Media,5,9.0,7.2
+808,Ethan Miller,16,Male,Sunhaven,11th,10.5,5.5,75,3,0.5,9,8,5,0,3.5,180,15,8.2,0.5,1.8,Social Media,2,12.0,9.5
+809,Chloe Adams,16,Female,Ironridge,11th,6.1,7.2,88,7,1.5,4,3,8,0,0.5,60,15,2.0,0.5,1.1,Browsing,8,8.9,2.5
+810,Ethan Walker,16,Male,Riverbend,11th,8.5,5.0,75,3,0.5,7,6,5,0,2.0,120,15,2.0,5.5,0.0,Gaming,5,10.0,7.1
+811,Kai Chen,14,Other,Starfall,9th,4.5,7.2,75,3,0.5,3,2,5,1,1.0,50,8,2.0,0.0,0.0,Social Media,8,5.0,2.5
+812,Caleb Mitchell,16,Male,Starfall,10th,7.5,5.5,75,5,1.2,6,5,6,1,2.5,120,15,3.0,2.0,0.8,Other,6,9.5,7.2
+813,Isabella Chen,16,Female,Ironridge,11th,7.5,6.0,75,5,0.5,3,2,6,1,1.5,150,10,5.5,0.0,0.5,Social Media,6,9.2,7.1
+814,Ethan Miller,16,Male,Northwood,11th,8.5,5.5,75,4,0.5,6,5,6,0,2.0,120,15,5.5,1.0,0.0,Social Media,5,10.0,7.2
+815,Chloe Fitzgerald,16,Female,Portsmith,11th,4.5,7.0,75,5,0.5,3,2,6,0,0.5,50,8,2.0,0.5,0.5,Social Media,8,6.0,2.5
+816,Caleb Mitchell,16,Male,Riverbend,11th,9.5,5.1,75,3,0.5,9,8,4,0,3.2,180,18,1.5,6.8,1.2,Gaming,3,11.2,9.1
+817,Elara Vance,14,Female,Greenfield,9th,4.5,7.0,88,7,1.2,3,2,8,1,1.5,55,10,2.0,0.5,1.0,Browsing,8,5.5,2.5
+818,Ethan Miller,16,Male,Greenfield,11th,7.5,5.0,72,4,0.5,7,6,5,0,2.5,150,15,4.5,1.0,0.3,Social Media,5,9.0,7.6
+819,Elara Vance,16,Female,Greenfield,11th,7.5,5.8,72,4,1.0,7,6,5,1,2.5,150,18,5.2,0.8,0.5,Social Media,5,9.0,7.1
+820,Ethan Carter,17,Male,Aethelgard,11th,10.5,4.2,55,2,0.3,9,9,3,0,3.5,195,20,7.5,1.0,0.2,Social Media,2,12.0,9.5
+821,Kai Chen,16,Other,Ironridge,11th,9.5,5.5,48,3,0.2,9,8,3,0,3.5,180,20,7.1,1.0,1.4,Gaming,2,11.0,9.2
+822,Ethan Walker,16,Male,Sunhaven,10th,7.5,6.8,85,5,1.2,6,5,7,1,2.1,120,15,1.0,1.5,5.0,Education,6,9.2,7.1
+823,Elara Vance,16,Female,Starfall,11th,7.5,5.5,75,3,1.2,6,5,6,0,2.5,150,15,4.8,1.0,1.7,Social Media,5,9.5,7.1
+824,Isabelle Dubois,14,Female,Greenfield,9th,4.5,7.1,78,4,0.5,3,2,8,1,1.2,80,10,0.7,2.8,0.5,Gaming,6,6.0,2.5
+825,Ethan Miller,16,Male,Riverbend,10th,7.5,5.5,75,5,1.2,6,5,6,1,2.1,120,15,4.5,1.0,0.8,Social Media,5,9.0,7.1
+826,Ethan Carter,16,Male,Ironridge,10th,7.5,5.0,78,4,0.5,7,5,6,0,2.5,150,15,1.2,4.2,0.8,Gaming,5,9.0,7.2
+827,Liam Harrison,16,Male,Aethelgard,11th,7.5,5.8,75,8,1.2,6,5,6,0,2.5,150,18,5.0,1.0,1.5,Social Media,8,10.2,7.3
+828,Caleb Evans,16,Male,Riverbend,11th,7.5,5.8,75,4,0.5,7,6,5,0,2.1,120,15,3.5,2.0,1.0,Browsing,5,9.2,6.1
+829,Ethan Miller,16,Male,Greenfield,11th,7.5,5.8,72,5,0.5,7,6,5,0,2.5,180,18,4.5,1.2,0.3,Social Media,6,10.2,7.2
+830,Chloe Peterson,16,Female,Greenfield,11th,4.5,7.2,88,7,1.1,3,2,8,0,0.5,75,15,2.5,0.5,1.0,Social Media,8,6.0,3.5
+831,Liam Miller,16,Male,Greenfield,11th,2.5,7.5,92,7,1.2,3,2,8,0,0.5,60,15,2.0,0.0,0.3,Social Media,9,3.8,2.1
+832,Chloe Davis,16,Female,Aethelgard,11th,7.5,5.0,75,4,1.2,6,5,6,0,3.2,120,15,4.5,1.0,0.8,Social Media,5,9.2,7.1
+833,Alex Johnson,16,Other,Ironridge,11th,7.5,5.8,75,4,0.5,7,6,5,0,2.5,120,15,3.0,2.0,1.0,Other,4,9.2,6.5
+834,Olivia Vance,16,Female,Riverbend,10th,8.5,7.1,78,4,0.5,7,5,6,0,2.5,120,10,1.2,5.5,0.8,Gaming,5,10.2,7.3
+835,Leo Thompson,16,Male,Sunhaven,11th,8.5,7.2,78,7,1.2,6,5,6,0,2.5,120,15,4.0,2.0,2.5,Education,8,10.2,7.3
+836,Ethan Sterling,16,Male,Ironridge,11th,8.5,5.5,75,5,1.2,6,7,5,1,2.5,150,15,5.0,2.0,1.5,Social Media,6,10.2,7.1
+837,Clara Henderson,16,Female,Ironridge,11th,9.5,5.0,72,3,0.2,9,8,4,0,3.2,180,18,7.5,0.5,1.1,Social Media,2,12.0,9.2
+838,Willow Bennett,16,Female,Starfall,11th,8.5,5.0,75,4,1.2,6,5,7,0,2.0,120,15,4.0,1.0,1.0,Browsing,5,10.5,7.2
+839,Ethan Walker,16,Male,Ironridge,11th,3.5,7.2,88,7,1.5,3,2,8,0,0.8,85,15,1.2,0.5,1.1,Browsing,6,5.0,2.1
+840,Ethan Miller,16,Male,Riverbend,10th,9.5,5.5,65,3,0.5,8,7,4,0,3.5,150,15,5.1,2.0,1.1,Browsing,3,11.0,9.2
+841,Ethan Walker,16,Male,Starfall,10th,10.5,5.0,55,3,0.5,9,8,4,0,3.5,180,15,2.0,7.0,1.5,Gaming,3,12.5,9.2
+842,Chloe Evans,16,Female,Riverbend,11th,3.5,7.0,88,7,1.0,3,2,8,0,0.5,60,10,0.8,2.0,0.7,Gaming,6,4.5,2.5
+843,Ethan Miller,16,Male,Greenfield,10th,4.5,7.0,85,7,1.2,3,2,8,0,1.5,60,10,1.0,0.5,1.0,Other,8,6.5,2.3
+844,Ethan Miller,16,Male,Riverbend,11th,4.5,7.2,88,7,1.5,3,2,8,1,1.1,70,10,1.2,0.8,0.5,Other,8,6.0,2.5
+845,Ethan Thompson,16,Male,Silverstream,11th,4.5,7.2,88,7,1.5,3,2,8,1,1.0,60,15,2.5,0.5,1.0,Social Media,8,5.5,2.5
+846,Isabella Chen,16,Female,Aethelgard,11th,10.5,5.0,65,3,0.2,9,8,4,0,3.5,180,20,7.5,1.0,0.5,Social Media,2,12.0,9.2
+847,Bella Carter,14,Female,Greenfield,9th,3.2,7.1,88,8,1.5,3,2,8,1,0.9,45,10,2.1,0.5,0.6,Social Media,9,4.0,2.5
+848,Liam Harrison,16,Male,Riverbend,11th,7.5,5.5,78,5,1.2,3,2,6,0,2.0,150,15,1.2,4.5,1.8,Gaming,8,9.0,3.2
+849,Ethan Chen,16,Male,Starfall,11th,4.5,7.2,78,5,1.2,4,3,6,1,0.5,70,10,1.1,0.9,2.5,Other,8,6.0,2.5
+850,Ethan Miller,16,Male,Portsmouth,11th,7.5,5.0,70,4,0.5,7,6,5,0,2.5,120,15,3.0,2.0,1.5,Browsing,5,9.0,6.2
+851,Jaxson Hayes,17,Male,Ironridge,11th,9.5,5.0,55,2,0.5,9,8,3,0,3.5,180,15,7.0,1.0,0.2,Social Media,3,12.0,8.5
+852,Ethan Miller,16,Male,Starfall,11th,4.5,7.2,88,7,1.5,3,2,8,1,2.1,80,15,2.5,0.5,0.0,Social Media,8,6.0,2.1
+853,Ethan Miller,16,Male,Riverbend,11th,7.5,5.8,72,4,0.5,6,5,6,1,2.5,120,15,4.0,1.0,1.5,Social Media,5,9.0,6.2
+854,Elara Finch,16,Female,Riverbend,11th,7.5,5.5,75,4,0.5,6,7,5,1,2.5,120,18,2.0,0.5,5.0,Education,6,9.0,7.2
+855,Ava Thompson,16,Female,Greenfield,11th,10.5,5.5,65,3,0.5,8,9,4,0,3.5,180,15,3.0,6.0,0.5,Gaming,3,12.5,9.5
+856,Olivia Thompson,16,Female,Northwood,11th,10.5,5.0,92,3,0.2,9,8,6,1,4.5,180,15,7.0,0.5,1.0,Social Media,4,12.0,9.5
+857,Coby Hawthorne,16,Male,Greenfield,11th,7.5,5.0,75,4,0.5,6,5,6,1,2.5,120,10,5.0,1.0,1.5,Browsing,6,9.0,6.5
+858,Leo Thompson,16,Male,Ironridge,10th,7.5,5.8,72,3,0.5,7,6,5,0,2.5,150,18,5.0,1.2,0.3,Social Media,4,9.0,7.0
+859,Leo Davies,16,Male,Portsmith,11th,7.5,5.5,72,4,0.5,7,6,5,0,2.1,150,15,4.5,1.0,1.1,Social Media,5,9.0,6.1
+860,Olivia Chen,16,Female,Clearwater,10th,9.5,5.5,65,3,0.5,8,7,5,0,3.5,180,18,6.2,1.0,0.3,Social Media,4,11.2,8.9
+861,Anya Sharma,16,Female,Riverbend,11th,7.5,5.8,75,5,1.2,7,6,5,0,2.5,120,15,4.1,0.8,0.3,Browsing,6,9.2,5.5
+862,Ava Chen,16,Female,Starfall,11th,7.5,5.8,75,4,0.5,6,5,6,0,2.5,120,15,2.1,4.0,1.0,Gaming,5,9.0,6.2
+863,Caleb Thompson,17,Male,Sunhaven,11th,10.5,5.2,75,2,0.5,9,8,4,0,2.5,180,15,7.2,1.5,0.3,Social Media,3,12.0,9.5
+864,Ethan Thompson,16,Male,Sunhaven,11th,11.5,5.1,62,3,0.5,9,8,4,0,3.5,180,18,8.5,1.2,0.1,Social Media,5,13.2,9.1
+865,Luna Vance,16,Female,Starfall,11th,10.5,5.0,55,3,0.2,9,8,3,0,2.5,180,20,3.5,6.0,1.0,Gaming,2,12.5,9.5
+866,Ethan Miller,16,Male,Northwood,11th,8.5,7.2,78,5,1.5,3,2,6,0,2.1,110,15,2.0,4.5,2.0,Gaming,8,10.1,3.2
+867,Ella Davis,16,Female,Clearwater,10th,8.5,5.0,75,4,0.5,7,6,5,0,2.0,150,15,1.0,0.5,7.0,Education,3,11.0,9.1
+868,Jasper Thorne,16,Male,Starfall,11th,4.5,7.2,88,8,1.5,3,2,8,1,1.2,75,15,1.5,0.5,2.0,Browsing,9,6.0,2.2
+869,Ethan Miller,16,Male,Starfall,11th,9.2,5.5,65,3,0.5,8,7,4,0,3.1,180,15,4.5,3.2,0.0,Gaming,2,10.5,8.9
+870,Ethan Hayes,16,Male,Ironridge,11th,7.5,5.5,75,4,0.5,6,5,6,0,2.2,150,15,1.8,4.5,1.2,Gaming,5,9.0,5.5
+871,Ethan Miller,16,Male,Ironridge,11th,7.5,5.5,72,3,0.5,7,6,5,0,2.5,150,18,2.0,4.5,1.0,Gaming,4,10.2,7.2
+872,Ethan Miller,16,Male,Sunhaven,11th,4.5,7.5,88,7,1.2,3,2,8,1,1.5,85,15,3.0,0.8,0.7,Social Media,8,6.0,2.5
+873,Ethan Miller,16,Male,Greenfield,11th,7.8,5.9,75,5,1.1,7,6,5,0,2.5,150,18,5.1,1.2,0.5,Social Media,4,9.5,6.5
+874,Ethan Clark,16,Male,Silverstream,11th,8.5,7.2,78,4,1.2,6,5,6,1,2.5,150,15,5.2,1.0,0.5,Social Media,5,10.5,6.3
+875,Ethan Davis,16,Male,Greenfield,10th,7.5,6.0,75,4,0.5,6,5,6,0,2.5,150,15,2.0,4.5,1.0,Gaming,5,10.0,6.2
+876,Liam Thompson,16,Male,Greenfield,11th,7.5,5.8,75,5,0.5,6,5,8,0,2.5,150,15,4.2,1.0,0.3,Social Media,6,9.2,5.5
+877,Chloe Baker,14,Female,Silverstream,9th,6.5,7.0,85,7,1.2,4,3,6,1,2.0,110,15,2.5,1.0,3.0,Education,8,8.5,5.5
+878,Ethan Miller,16,Male,Ironridge,10th,4.5,7.0,78,5,0.5,3,2,6,0,1.0,80,10,1.5,2.0,1.0,Gaming,8,6.5,2.1
+879,Ethan Clark,16,Male,Sunhaven,10th,7.5,5.8,78,3,0.5,6,5,5,0,2.1,150,15,2.0,4.5,0.5,Gaming,4,9.0,7.2
+880,Ethan Foster,16,Male,Aethelgard,10th,10.5,5.8,65,3,0.5,8,7,4,0,3.5,180,15,1.2,3.1,4.2,Education,3,14.2,7.8
+881,Isabella Thorne,16,Female,Greenfield,11th,7.5,6.0,85,5,1.0,6,5,8,0,2.5,120,15,2.0,1.5,3.0,Education,8,10.0,7.2
+882,Leo Vance,16,Male,Sunhaven,10th,9.5,6.0,75,5,0.5,6,5,6,0,2.5,120,15,2.0,7.0,0.5,Gaming,5,12.0,7.2
+883,Ethan Miller,16,Male,Ironridge,11th,7.8,5.5,72,3,0.5,7,6,4,1,2.5,180,15,2.1,4.5,0.8,Gaming,3,10.2,5.9
+884,Willow Bennett,16,Female,Ironridge,11th,7.8,7.2,88,5,0.5,6,5,7,1,2.5,150,15,5.5,0.5,1.2,Social Media,5,9.5,6.5
+885,Elara Vance,16,Female,Ironridge,11th,7.1,5.8,75,4,0.5,6,5,6,1,2.5,120,15,2.1,4.2,0.8,Gaming,5,9.5,7.5
+886,Chloe Adams,17,Female,Portsmith,12th,9.5,5.2,65,3,0.5,9,8,4,0,3.5,180,15,7.8,0.5,0.2,Social Media,2,11.5,9.2
+887,Elara Vance,16,Female,Aethelgard,11th,6.5,7.0,88,4,1.5,3,2,8,1,2.0,50,15,1.0,3.5,1.2,Gaming,8,9.2,3.2
+888,Liam Davis,17,Male,Clearwater,11th,9.5,5.0,55,2,0.5,9,8,3,0,3.2,180,18,7.5,0.5,1.0,Social Media,2,11.2,9.2
+889,Ethan Miller,16,Male,Northwood,11th,8.5,5.0,75,4,1.2,6,5,6,1,2.5,120,15,4.5,2.0,1.0,Social Media,5,10.2,7.2
+890,Quinn Sterling,16,Other,Ironridge,11th,10.5,5.0,65,2,0.5,8,9,3,0,4.5,150,20,1.2,7.8,0.1,Gaming,3,13.0,9.5
+891,Olivia Bennett,14,Female,Sunhaven,9th,4.5,7.2,88,8,1.5,3,2,8,0,1.1,75,15,2.8,0.5,0.9,Social Media,9,5.9,2.9
+892,Elara Vance,14,Female,Ironridge,9th,3.5,6.9,78,7,1.2,4,3,8,0,1.0,85,15,1.8,0.5,0.2,Browsing,6,4.2,2.5
+893,Aurora Bellweather,16,Female,Clearwater,11th,4.5,7.2,88,7,1.5,3,2,8,1,1.0,60,15,2.5,0.5,1.0,Social Media,8,5.0,2.5
+894,Leo Thompson,16,Male,Riverbend,11th,7.5,5.0,65,4,0.5,7,6,5,0,2.5,120,15,2.0,4.5,0.0,Gaming,4,10.0,5.5
+895,Ethan Carter,16,Male,Clearwater,11th,7.5,5.2,72,4,0.5,6,5,6,0,2.5,150,18,2.0,5.0,0.5,Gaming,5,10.2,6.1
+896,Ethan Thompson,16,Male,Starfall,10th,7.5,6.0,85,5,1.2,6,5,7,1,2.5,150,10,2.0,1.0,4.5,Education,8,9.0,5.5
+897,Willow Brooks,16,Female,Starfall,11th,10.5,5.0,65,4,0.2,9,8,3,0,3.5,180,18,6.0,1.0,0.5,Browsing,3,12.5,9.1
+898,Zellara Thorne,16,Other,Sunhaven,11th,10.5,5.1,48,2,0.2,9,8,3,0,4.5,180,18,1.5,7.0,0.0,Gaming,3,14.2,9.5
+899,Isabella Thorne,16,Female,Ironridge,11th,7.8,5.9,75,5,1.2,6,5,6,1,2.5,120,15,3.5,2.0,1.3,Other,6,9.5,7.2
+900,Caleb Thompson,16,Male,Greenfield,11th,10.5,5.5,55,2,0.5,8,7,3,0,3.0,180,15,2.5,7.5,0.5,Gaming,2,14.0,9.2
+901,Ethan Baker,16,Male,Riverbend,11th,8.5,5.0,75,5,1.1,7,6,5,0,2.5,120,15,2.0,4.1,0.7,Gaming,6,10.2,5.5
+902,Liam Walker,16,Male,Clearwater,11th,8.5,5.0,78,4,1.2,6,4,6,1,2.5,120,15,5.2,1.8,1.0,Social Media,5,10.2,7.1
+903,Ethan Miller,16,Male,Clearwater,11th,4.5,7.2,88,7,1.2,4,3,8,1,1.5,75,9,2.8,0.5,1.2,Social Media,8,6.0,2.5
+904,Ethan Miller,16,Male,Sunhaven,11th,7.5,5.5,75,5,0.5,6,7,5,0,2.8,150,15,4.5,1.0,0.8,Social Media,6,10.2,7.2
+905,Sarah Miller,14,Female,Greenfield,9th,4.5,7.0,78,7,1.2,3,3,8,0,0.5,60,8,2.5,0.5,1.0,Social Media,8,6.0,2.7
+906,Caleb Thompson,14,Male,Starfall,9th,4.5,7.2,88,7,1.2,3,2,8,1,1.5,60,10,1.1,2.5,0.9,Gaming,8,6.0,2.5
+907,Leo Sterling,14,Male,Starfall,9th,4.5,7.0,75,7,1.2,4,3,6,0,1.5,85,15,3.0,0.5,1.0,Social Media,8,6.0,2.5
+908,Caleb Davies,16,Male,Ironridge,11th,8.5,5.2,65,4,1.2,7,6,5,1,2.5,150,15,2.0,4.2,0.3,Gaming,5,10.1,7.5
+909,Ethan Carter,16,Male,Riverbend,11th,7.2,5.5,78,5,1.2,6,5,6,0,2.5,150,10,2.1,2.0,3.1,Education,6,9.5,6.2
+910,Evelyn Thompson,16,Female,Aethelgard,11th,10.5,5.8,75,4,0.5,9,8,5,1,3.2,180,20,2.5,1.0,6.0,Education,3,12.0,9.5
+911,Ethan Williams,16,Male,Aethelgard,11th,9.5,5.5,55,3,0.5,8,7,4,0,2.5,180,15,5.0,3.0,1.0,Browsing,3,11.2,9.1
+912,Ethan Carter,14,Male,Ironridge,9th,4.5,7.0,78,7,1.2,3,2,6,1,1.5,80,10,0.5,0.2,0.8,Other,8,6.0,3.2
+913,Amelia Vance,14,Female,Sunhaven,9th,6.5,7.2,88,7,1.5,4,3,8,1,2.0,120,15,2.5,1.0,3.0,Education,8,8.0,5.5
+914,Chloe Davies,16,Female,Ironridge,11th,7.5,5.8,78,4,1.1,6,5,6,0,2.5,120,15,5.2,0.5,1.4,Social Media,6,9.0,7.2
+915,Ava Thompson,16,Female,Aethelgard,11th,7.5,5.2,78,5,0.5,6,5,6,1,2.1,150,18,2.5,4.0,0.8,Gaming,5,9.2,7.1
+916,Liam Evans,16,Male,Starfall,11th,10.5,5.5,72,3,0.5,7,8,4,0,3.5,180,15,8.5,1.0,0.5,Social Media,3,12.0,9.2
+917,Anya Petrova,16,Female,Clearwater,11th,10.5,5.0,75,3,0.5,9,8,4,0,4.5,180,20,7.5,0.5,1.5,Social Media,4,13.0,9.5
+918,Lily Adams,16,Female,Riverbend,11th,6.5,7.8,88,7,1.2,3,2,8,1,2.1,75,10,1.1,4.2,0.5,Gaming,8,9.5,3.5
+919,Ethan Thompson,16,Male,Clearwater,11th,10.5,5.0,65,2,0.2,8,9,3,0,3.0,180,15,1.5,7.5,0.5,Gaming,2,11.0,9.5
+920,Elara Vance,16,Female,Starfall,10th,4.3,7.2,88,7,1.1,3,2,8,0,0.5,75,10,1.2,0.5,1.1,Other,8,6.5,3.2
+921,Anya Petrova,16,Female,Starfall,11th,4.1,7.5,88,5,1.2,3,2,6,1,1.5,60,15,1.8,0.5,1.8,Browsing,8,5.5,2.5
+922,Eleanor Vance,16,Female,Riverbend,10th,10.5,5.9,55,3,0.5,9,10,4,0,2.5,180,18,7.5,1.0,2.0,Social Media,3,13.5,9.5
+923,Isabella Sterling,16,Female,Riverbend,10th,8.5,5.9,72,4,0.5,8,7,5,0,2.5,150,18,4.2,0.0,0.3,Browsing,3,10.5,9.2
+924,Ethan Sterling,16,Male,Greenfield,10th,7.5,5.8,72,4,1.2,6,5,5,0,2.5,150,15,4.5,2.0,1.0,Social Media,5,9.2,7.1
+925,Ethan Holloway,16,Male,Starfall,10th,4.8,7.2,85,7,1.5,3,2,8,1,1.2,75,15,1.8,2.5,0.5,Gaming,8,6.5,3.1
+926,Chloe Davies,16,Female,Starfall,10th,7.5,5.8,75,7,0.5,7,6,5,0,2.5,180,15,2.0,1.5,4.0,Education,4,9.2,8.5
+927,Olivia Martinez,16,Female,Ironridge,11th,9.5,5.1,72,3,0.2,9,8,4,0,3.5,180,20,7.1,0.5,1.9,Social Media,3,10.2,9.1
+928,Liam Miller,16,Male,Greenfield,11th,7.5,5.0,75,4,0.5,6,5,6,0,2.5,150,18,2.0,4.5,0.8,Gaming,5,9.0,7.2
+929,Ethan Carter,16,Male,Greenfield,11th,4.5,7.0,85,7,1.2,4,3,8,1,2.1,120,15,2.0,0.5,1.0,Social Media,8,6.0,2.5
+930,Ethan Miller,14,Male,Greenfield,9th,4.5,7.0,88,7,1.5,3,2,8,0,1.0,80,10,2.5,1.0,1.0,Browsing,6,5.0,2.9
+931,Ethan Sterling,16,Male,Sunhaven,11th,7.5,5.8,72,3,0.5,6,5,6,0,2.0,150,15,4.5,1.0,1.0,Social Media,5,9.0,7.1
+932,Ethan Davies,14,Male,Silverstream,9th,4.5,7.0,85,5,1.2,3,2,8,1,1.0,40,8,0.2,0.3,3.5,Education,6,6.0,2.5
+933,Ethan Foster,16,Male,Starfall,11th,10.5,5.2,75,3,0.5,8,9,4,1,3.5,150,18,2.1,7.5,0.9,Gaming,3,14.2,9.1
+934,Elara Sinclair,16,Female,Northwood,11th,9.5,5.0,55,3,0.5,8,7,4,0,2.5,180,15,1.0,7.0,1.5,Gaming,3,10.0,9.2
+935,Chloe Miller,16,Female,Greenfield,11th,4.5,7.0,85,8,1.2,3,2,8,1,1.5,70,10,3.5,0.0,0.8,Social Media,9,6.1,3.2
+936,Ethan Miller,17,Male,Sunhaven,11th,8.5,5.5,78,4,0.5,8,7,5,1,2.5,150,15,2.0,3.0,3.5,Education,4,10.5,9.2
+937,Brandon Williams,16,Male,Clearwater,10th,7.5,5.5,72,3,0.5,7,6,5,0,2.0,150,18,1.0,6.0,0.5,Gaming,4,10.5,7.1
+938,Elara Vance,16,Female,Sunhaven,11th,9.8,7.0,75,4,0.5,7,6,5,1,2.5,150,15,2.1,6.2,1.0,Gaming,5,10.2,7.3
+939,Elena Vance,16,Female,Greenfield,11th,7.5,5.8,75,4,0.5,6,5,6,0,2.5,150,15,2.0,4.5,0.5,Gaming,5,10.2,7.2
+940,Nova Sterling,16,Other,Starfall,11th,9.5,5.2,55,3,0.2,9,9,2,0,4.0,180,20,6.5,1.0,0.5,Social Media,2,12.0,9.2
+941,Elara Hayes,16,Female,Sunhaven,10th,9.5,5.8,75,4,0.5,8,7,5,0,3.5,180,15,7.5,1.0,1.0,Social Media,5,12.0,9.2
+942,Ethan Carter,16,Male,Starfall,11th,7.5,5.8,78,5,1.2,6,5,6,1,2.5,150,15,4.5,1.0,0.5,Social Media,6,9.0,7.3
+943,Ethan Campbell,16,Male,Ironridge,11th,11.5,5.2,55,2,0.5,9,8,3,0,3.5,180,20,1.2,8.5,1.8,Gaming,2,15.2,9.2
+944,Chloe Adams,16,Female,Starfall,10th,8.5,7.0,78,5,1.2,6,5,6,1,2.5,120,15,3.0,2.0,1.0,Browsing,5,10.0,6.2
+945,Caleb Henderson,16,Male,Ironridge,11th,7.5,5.2,78,4,0.5,7,6,8,0,2.5,150,15,2.2,3.1,0.8,Other,5,10.2,7.1
+946,Ethan Davies,14,Male,Sunhaven,9th,4.5,7.0,75,5,1.2,3,2,6,1,1.0,60,8,0.5,0.2,3.8,Education,8,6.5,2.5
+947,Olivia Thompson,16,Female,Greenfield,11th,10.5,5.2,75,3,0.5,8,7,4,0,3.5,180,20,4.1,3.2,1.1,Other,4,13.5,9.2
+948,Ethan Carter,16,Male,Aethelgard,10th,7.5,6.0,75,5,0.5,6,5,6,0,2.5,120,15,2.0,4.5,1.0,Gaming,5,9.0,6.2
+949,Isabella Thompson,16,Female,Riverbend,11th,9.5,5.5,65,2,0.5,8,7,4,0,3.5,180,18,6.5,1.0,2.0,Social Media,3,11.0,9.2
+950,Willow Hayes,16,Female,Sunhaven,11th,4.5,7.0,85,7,1.2,3,2,8,0,1.5,80,15,1.5,0.5,2.0,Browsing,8,6.0,2.1
+951,Isabelle Moreau,16,Female,Aethelgard,11th,6.3,7.2,75,7,0.5,6,5,6,0,2.1,110,15,2.5,0.7,1.1,Other,5,9.0,7.5
+952,Chloe Adams,16,Female,Portsmith,10th,3.5,7.2,85,7,1.2,3,2,8,1,0.8,60,8,2.5,0.0,1.0,Social Media,8,4.5,2.1
+953,Luna Sterling,14,Female,Clearwater,9th,4.5,7.0,88,5,1.2,3,2,8,0,0.5,55,10,0.5,3.0,1.0,Gaming,8,6.0,2.5
+954,Ethan Carter,16,Male,Clearwater,11th,6.5,7.0,75,5,0.5,7,6,5,1,2.5,120,15,3.2,1.1,1.9,Browsing,4,8.5,5.5
+955,Aurora Nightingale,16,Female,Portsmith,11th,9.5,5.0,75,4,0.5,8,9,5,1,3.5,180,18,7.0,0.5,0.2,Social Media,3,12.0,9.2
+956,Ethan Chen,16,Male,Greenfield,11th,6.5,7.0,75,5,0.5,4,3,6,1,1.5,80,10,1.5,3.0,0.5,Gaming,8,9.0,2.8
+957,Caleb Thorne,16,Male,Riverbend,10th,9.5,5.0,55,3,0.5,8,9,4,0,2.5,150,18,7.0,1.0,0.5,Social Media,3,11.0,9.2
+958,Ethan Carter,16,Male,Silverstream,10th,4.5,7.0,78,5,1.0,3,3,6,0,1.2,80,10,3.5,0.8,0.2,Social Media,8,6.0,3.1
+959,Anya Sharma,16,Female,Riverbend,10th,7.5,6.0,85,5,1.2,6,5,8,0,2.1,120,15,2.0,1.0,3.5,Education,6,9.0,7.2
+960,Aiden Thompson,16,Male,Northwood,11th,10.5,5.2,72,3,0.5,8,9,4,0,3.5,180,15,2.0,7.5,1.0,Gaming,3,13.2,9.5
+961,Aurora Hayes,16,Female,Sunhaven,11th,10.5,5.1,75,3,0.2,8,9,4,0,3.5,180,15,7.5,1.0,0.0,Social Media,5,12.0,9.2
+962,Ethan Carter,16,Male,Riverbend,11th,7.8,5.5,88,5,1.2,3,3,6,1,2.5,150,18,1.5,0.5,5.8,Education,6,10.2,7.3
+963,Olivia Chen,16,Female,Silverstream,11th,8.5,6.0,75,5,0.5,6,5,6,1,2.5,120,10,2.0,5.0,1.0,Gaming,5,10.0,7.2
+964,Chloe Davis,16,Female,Greenfield,11th,4.5,7.8,92,8,1.2,3,2,8,0,1.5,60,10,3.0,0.5,0.2,Social Media,9,6.0,2.5
+965,Jasper Davies,16,Male,Greenfield,10th,4.5,5.5,75,5,0.5,6,5,6,1,1.5,120,8,1.2,3.0,0.3,Gaming,6,5.8,6.5
+966,Ethan Thompson,16,Male,Riverbend,10th,7.5,7.0,85,7,1.2,3,2,8,1,2.5,110,15,0.5,5.0,2.0,Gaming,8,9.0,2.5
+967,Lily Chen,16,Female,Greenfield,11th,7.5,5.0,78,4,2.1,6,5,6,1,2.5,150,18,2.0,0.0,4.5,Education,5,9.0,8.9
+968,Eleanor Vance,16,Female,Greenfield,11th,4.5,7.0,88,7,1.2,3,2,8,0,1.0,60,15,2.5,0.0,0.5,Social Media,9,6.0,2.1
+969,Ethan Carter,16,Male,Clearwater,11th,7.5,5.0,78,4,1.2,6,5,6,1,2.5,120,15,2.1,3.0,2.4,Education,6,9.0,6.5
+970,Ethan Davies,16,Male,Ironridge,11th,6.5,5.8,75,7,1.2,6,5,6,1,2.5,110,15,2.1,1.3,3.1,Education,5,9.2,5.5
+971,Zephyr Quinn,16,Other,Starfall,10th,7.5,5.9,77,4,0.5,7,6,5,0,2.1,120,15,4.5,0.0,1.0,Social Media,5,9.0,7.2
+972,Anya Petrova,16,Female,Clearwater,11th,8.5,5.0,78,5,1.2,6,5,6,0,2.5,150,15,5.0,0.5,0.0,Social Media,6,10.2,7.1
+973,Leo Walker,16,Male,Starfall,11th,8.5,5.0,75,3,0.5,6,5,4,0,2.5,150,18,2.0,5.5,1.0,Gaming,5,10.5,7.1
+974,Anya Sharma,16,Female,Riverbend,11th,4.5,7.0,92,8,1.5,3,2,8,1,0.5,50,8,0.8,0.2,3.5,Education,9,5.0,2.1
+975,Ethan Carter,16,Male,Silverstream,10th,4.5,7.0,88,7,1.5,3,2,8,1,0.9,60,10,0.4,0.2,3.9,Education,9,6.0,2.5
+976,Chloe Davis,16,Female,Riverbend,11th,7.5,5.8,75,7,0.5,6,5,6,1,2.5,120,15,4.5,1.0,1.2,Social Media,6,9.5,6.5
+977,Alex Sterling,16,Other,Aethelgard,10th,7.5,5.0,65,3,0.5,6,7,4,1,2.5,110,15,2.0,4.5,0.0,Gaming,2,9.0,7.2
+978,Liam Harrison,16,Male,Starfall,11th,10.5,5.0,55,2,0.5,8,9,3,0,3.0,180,15,2.0,7.5,1.0,Gaming,2,11.0,9.5
+979,Elara Vance,14,Female,Starfall,9th,4.5,7.2,88,7,1.1,3,2,8,1,0.5,60,8,2.0,0.5,2.0,Browsing,8,6.0,2.5
+980,Olivia Brooks,16,Female,Ironridge,11th,7.5,6.0,88,5,1.2,7,6,8,0,2.0,150,15,5.0,1.8,0.7,Social Media,6,10.5,5.5
+981,Lily Chen,16,Female,Clearwater,10th,10.5,5.0,65,3,0.5,9,8,3,0,3.5,185,15,2.0,3.5,0.5,Other,2,12.5,9.2
+982,Ethan Carter,16,Male,Clearwater,10th,7.5,5.1,75,5,1.2,6,5,6,1,2.5,150,15,4.5,2.0,1.0,Social Media,5,9.0,6.1
+983,Ethan Baker,16,Male,Greenfield,11th,7.8,5.5,74,5,0.5,7,6,5,0,2.5,150,18,4.5,0.5,0.8,Social Media,4,9.5,5.9
+984,Kai Chen,16,Other,Starfall,10th,4.5,7.0,88,7,1.2,3,2,8,1,1.5,110,15,1.8,0.5,0.2,Social Media,8,6.2,2.5
+985,Ethan Carter,16,Male,Silverstream,11th,6.5,7.5,85,7,1.2,3,2,8,0,2.1,120,15,1.5,4.0,0.5,Gaming,8,9.0,3.2
+986,Chloe Davis,16,Female,Sunhaven,11th,6.8,5.5,75,5,0.5,6,5,6,0,2.0,120,15,4.5,1.0,1.0,Social Media,5,9.2,7.1
+987,Ethan Miller,16,Male,Starfall,10th,7.5,5.8,75,5,1.2,7,6,5,0,2.5,150,15,5.5,0.5,1.0,Social Media,6,10.2,7.2
+988,Elara Vance,16,Female,Ironridge,11th,7.5,5.0,75,3,0.5,6,5,6,0,2.0,150,18,2.0,4.5,1.0,Gaming,5,9.0,6.2
+989,Chloe Davies,16,Female,Sunhaven,11th,7.5,6.2,75,5,1.2,6,5,6,1,2.5,120,15,4.5,1.0,2.0,Social Media,8,9.5,7.2
+990,Ethan Thompson,16,Male,Greenfield,11th,8.5,6.0,75,4,1.2,7,6,5,1,2.5,120,15,1.0,2.0,4.5,Education,5,10.2,5.5
+991,Ethan Carmichael,16,Male,Silverstream,11th,6.5,7.0,75,5,0.5,7,6,6,0,2.0,120,15,4.5,0.5,1.0,Social Media,5,8.0,7.2
+992,Anya Petrova,16,Female,Starfall,11th,8.5,7.0,78,4,0.5,6,5,6,1,2.5,110,15,2.0,4.5,1.0,Gaming,5,10.0,7.2
+993,Ethan Carter,16,Male,Starfall,11th,7.5,5.8,75,5,1.2,6,5,6,1,2.5,120,15,1.5,0.5,5.5,Education,6,9.0,6.5
+994,Olivia Bennett,16,Female,Sunhaven,11th,8.5,7.1,75,5,1.2,6,5,6,0,2.5,120,18,3.5,2.0,1.0,Other,6,10.2,5.5
+995,Ethan Miller,16,Male,Starfall,10th,7.5,5.8,72,4,0.5,6,6,5,0,2.5,150,15,5.0,1.0,1.5,Social Media,5,9.0,7.2
+996,Ava Harrison,16,Female,Silverstream,11th,9.5,5.0,65,3,0.5,8,7,4,0,2.5,180,20,1.2,0.3,8.0,Education,3,11.0,8.5
+997,Chloe Evans,16,Female,Aethelgard,11th,4.5,7.0,92,7,1.5,3,2,8,1,1.0,80,10,0.5,0.0,3.5,Education,9,6.0,2.5
+998,Ethan Carter,16,Male,Greenfield,11th,4.5,7.2,88,7,1.5,3,2,8,0,1.1,75,15,1.2,0.5,2.8,Browsing,9,6.5,2.1
+999,Ethan Miller,16,Male,Silverstream,10th,7.5,5.5,75,5,1.2,6,5,6,0,2.0,120,15,2.0,1.5,4.0,Education,6,10.2,5.5
+1000,Aurora Vance,16,Female,Clearwater,11th,7.5,5.8,75,5,0.5,6,5,6,1,2.5,120,15,4.2,0.8,1.0,Social Media,5,9.0,7.2
